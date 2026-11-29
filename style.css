@@ -258,28 +258,26 @@ body {
     gap: 6px;
     flex-shrink: 0;
 }
-.saved-spotify-btn {
-    background: #1DB954;
-    color: white;
-    text-decoration: none;
-    border-radius: 6px;
-    padding: 5px 10px;
-    font-size: 0.75em;
-    text-align: center;
-    white-space: nowrap;
+/* Service logos: quiet until you point at them */
+.saved-listen {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
 }
-.saved-spotify-btn:hover { background: #1ed760; }
-.saved-apple-btn {
-    background: #FA2D48;
-    color: white;
-    text-decoration: none;
-    border-radius: 6px;
-    padding: 5px 10px;
-    font-size: 0.75em;
-    text-align: center;
-    white-space: nowrap;
+.saved-listen a {
+    display: block;
+    line-height: 0;
+    filter: grayscale(1);
+    opacity: 0.55;
+    transition: filter 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
 }
-.saved-apple-btn:hover { background: #fb5368; }
+.saved-listen a:hover,
+.saved-listen a:focus-visible {
+    filter: none;
+    opacity: 1;
+    transform: translateY(-1px);
+}
+.saved-listen svg { width: 24px; height: 24px; display: block; }
 .saved-share-btn {
     background: transparent;
     border: 1px solid #8281FE;
@@ -450,11 +448,25 @@ h3 {
 
 }
 
+/* Find Album: a disc that hovers gently and leans toward the cursor or the tilt of the phone.
+   --tx / --ty come from script.js; the float uses "translate" so it never fights "transform". */
 #explore-button {
-    background: var(--accent);
+    --tx: 0px;
+    --ty: 0px;
+    --s: 1;
+    position: relative;
+    z-index: 1;
     border: none;
     border-radius: 50%;
-    box-shadow: 0 0 0 11px var(--bg), 0 0 0 12px rgba(130, 129, 254, 0.45), 0 18px 40px var(--shadow);
+    /* Light catches the top of the disc and shifts as it leans */
+    background:
+        radial-gradient(circle at calc(36% + var(--tx) * 2.5) calc(28% + var(--ty) * 2.5), rgba(255, 255, 255, 0.38), rgba(255, 255, 255, 0) 46%),
+        radial-gradient(circle at 50% 110%, #6563ee, rgba(101, 99, 238, 0) 62%),
+        var(--accent);
+    box-shadow:
+        0 0 0 11px var(--bg),
+        0 0 0 12px rgba(130, 129, 254, 0.45),
+        inset 0 -6px 14px rgba(60, 50, 200, 0.25);
     width: 176px;
     height: 176px;
     margin: 12px;
@@ -463,7 +475,31 @@ h3 {
     justify-content: center;
     align-items: center;
     cursor: pointer;
-    transition: transform 0.2s ease-in-out;
+    transform: translate(var(--tx), var(--ty)) scale(var(--s));
+    transition: transform 0.35s var(--ease-out), box-shadow 0.3s ease;
+    animation: disc-float 5.5s ease-in-out infinite;
+}
+/* Soft shadow on the "floor" that shrinks as the disc rises */
+.button-wrap::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    width: 64%;
+    height: 18px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, var(--shadow), transparent);
+    transform: translateX(-50%);
+    animation: disc-shadow 5.5s ease-in-out infinite;
+    pointer-events: none;
+}
+@keyframes disc-float {
+    0%, 100% { translate: 0 0; }
+    50% { translate: 0 -7px; }
+}
+@keyframes disc-shadow {
+    0%, 100% { transform: translateX(-50%) scale(1); opacity: 1; }
+    50% { transform: translateX(-50%) scale(0.82); opacity: 0.6; }
 }
 
 /* עיצוב הטקסט */
@@ -476,12 +512,19 @@ h3 {
 }
 
 #explore-button:hover {
-    transform: scale(1.08);
-    transition: transform 0.2s ease-in-out;
+    --s: 1.06;
+    box-shadow:
+        0 0 0 11px var(--bg),
+        0 0 0 13px rgba(130, 129, 254, 0.7),
+        inset 0 -6px 14px rgba(60, 50, 200, 0.25);
 }
-
 #explore-button:active {
-    transform: scale(0.95);
+    --s: 0.95;
+    transition-duration: 0.12s;
+}
+@media (prefers-reduced-motion: reduce) {
+    #explore-button, .button-wrap::after { animation: none; }
+    #explore-button { --tx: 0px !important; --ty: 0px !important; }
 }
 
 

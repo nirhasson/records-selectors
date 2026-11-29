@@ -6,6 +6,54 @@ const NO_COVER_IMAGE = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/
 
 // --- Motion helpers ---
 const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Small service logos for the saved albums list (same artwork as the album pages)
+const SERVICE_ICONS = {
+  spotify: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1DB954"/><g fill="none" stroke="#121212" stroke-linecap="round"><path d="M5.6 9.1c4-1.25 9-.95 12.6 1.2" stroke-width="2"/><path d="M6.3 12.7c3.4-1 7.5-.65 10.4 1.15" stroke-width="1.7"/><path d="M7 16.1c2.8-.75 5.8-.45 8.1.9" stroke-width="1.4"/></g></svg>',
+  apple: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5.5" fill="#FA2D48"/><g fill="#fff" transform="translate(0.8 0)"><path d="M9.2 7.7 17.6 5.6v9.6h-1.35V8.75L10.55 10.2v6.6H9.2Z"/><ellipse cx="8.1" cy="16.9" rx="2.25" ry="1.75" transform="rotate(-18 8.1 16.9)"/><ellipse cx="15.15" cy="15.3" rx="2.25" ry="1.75" transform="rotate(-18 15.15 15.3)"/></g></svg>',
+  bandcamp: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1DA0C3"/><path d="M4.2 16.2 9.1 7.8h10.7l-4.9 8.4Z" fill="#fff"/></svg>',
+};
+
+// Find Album leans a few pixels toward the cursor (computers) or with the tilt of the phone,
+// so it feels like a real disc. iPhones only send tilt after a permission prompt, which we
+// don't show, so there it just floats.
+(function discMotion() {
+  const start = () => {
+    const button = document.getElementById('explore-button');
+    if (!button || reducedMotion()) return;
+    // At most 3px of lean, eased toward the target a little each frame so it drifts rather than jumps
+    const MAX = 3, EASE = 0.045;
+    let frame = 0, x = 0, y = 0, targetX = 0, targetY = 0;
+    const step = () => {
+      x += (targetX - x) * EASE;
+      y += (targetY - y) * EASE;
+      button.style.setProperty('--tx', x.toFixed(2) + 'px');
+      button.style.setProperty('--ty', y.toFixed(2) + 'px');
+      frame = Math.abs(targetX - x) + Math.abs(targetY - y) > 0.02 ? requestAnimationFrame(step) : 0;
+    };
+    const lean = (nx, ny) => {
+      targetX = Math.max(-1, Math.min(1, nx)) * MAX;
+      targetY = Math.max(-1, Math.min(1, ny)) * MAX;
+      if (!frame) frame = requestAnimationFrame(step);
+    };
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      document.addEventListener('pointermove', (e) => {
+        const r = button.getBoundingClientRect();
+        lean((e.clientX - (r.left + r.width / 2)) / (window.innerWidth / 2),
+             (e.clientY - (r.top + r.height / 2)) / (window.innerHeight / 2));
+      }, { passive: true });
+      document.addEventListener('pointerleave', () => lean(0, 0));
+    } else {
+      // Phone held upright tilts about 45° toward you; measure from there
+      window.addEventListener('deviceorientation', (e) => {
+        if (e.gamma == null || e.beta == null) return;
+        lean(e.gamma / 25, (e.beta - 45) / 25);
+      }, { passive: true });
+    }
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
 const EASE_OUT = 'cubic-bezier(0.16, 1, 0.3, 1)';
 const wait = (ms) => new Promise(r => setTimeout(r, ms));
 
@@ -305,8 +353,11 @@ function renderSavedList(animate = false) {
         <div class="saved-card-meta">${album.year || ''} ${album.genre ? '· ' + album.genre : ''}</div>
       </div>
       <div class="saved-card-actions">
-        ${album.spotifyLink ? `<a class="saved-spotify-btn" href="${album.spotifyLink}" target="_blank" rel="noopener">▶ Spotify</a>` : ''}
-        <a class="saved-apple-btn" href="${appleMusicLink(album)}" target="_blank" rel="noopener">▶ Apple Music</a>
+        <div class="saved-listen">
+          ${album.spotifyLink ? `<a href="${album.spotifyLink}" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Spotify">${SERVICE_ICONS.spotify}</a>` : ''}
+          <a href="${appleMusicLink(album)}" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Apple Music">${SERVICE_ICONS.apple}</a>
+          ${album.links?.bandcamp ? `<a href="${album.links.bandcamp}" target="_blank" rel="noopener" aria-label="Listen on Bandcamp" title="Bandcamp">${SERVICE_ICONS.bandcamp}</a>` : ''}
+        </div>
         <button class="saved-share-btn" data-id="${id}">Share</button>
         <button class="saved-remove-btn" data-id="${id}">Remove</button>
       </div>
