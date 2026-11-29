@@ -763,9 +763,9 @@ body.light-page {
 .pick-listen a:hover { color: var(--accent-ink); border-color: var(--accent-line); }
 .pick-listen .listen-icon { width: 18px; height: 18px; }
 .pick-listen .listen-icon {
-    filter: grayscale(1);
-    opacity: 0.55;
-    transition: filter 0.2s ease, opacity 0.2s ease;
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
 }
 .pick-listen a:hover .listen-icon,
-.pick-listen a:focus-visible .listen-icon { filter: none; opacity: 1; }
+.pick-listen a:focus-visible .listen-icon,
+.pick-listen a:active .listen-icon { opacity: 1; }

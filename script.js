@@ -7,7 +7,7 @@ const NO_COVER_IMAGE = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/
 // --- Motion helpers ---
 const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Small service logos for the saved albums list (same artwork as the album pages)
+// Service logos for the Saved Albums buttons (same artwork as the album pages)
 const SERVICE_ICONS = {
   spotify: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1DB954"/><g fill="none" stroke="#121212" stroke-linecap="round"><path d="M5.6 9.1c4-1.25 9-.95 12.6 1.2" stroke-width="2"/><path d="M6.3 12.7c3.4-1 7.5-.65 10.4 1.15" stroke-width="1.7"/><path d="M7 16.1c2.8-.75 5.8-.45 8.1.9" stroke-width="1.4"/></g></svg>',
   apple: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5.5" fill="#FA2D48"/><g fill="#fff" transform="translate(0.8 0)"><path d="M9.2 7.7 17.6 5.6v9.6h-1.35V8.75L10.55 10.2v6.6H9.2Z"/><ellipse cx="8.1" cy="16.9" rx="2.25" ry="1.75" transform="rotate(-18 8.1 16.9)"/><ellipse cx="15.15" cy="15.3" rx="2.25" ry="1.75" transform="rotate(-18 15.15 15.3)"/></g></svg>',
@@ -353,11 +353,9 @@ function renderSavedList(animate = false) {
         <div class="saved-card-meta">${album.year || ''} ${album.genre ? '· ' + album.genre : ''}</div>
       </div>
       <div class="saved-card-actions">
-        <div class="saved-listen">
-          ${album.spotifyLink ? `<a href="${album.spotifyLink}" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Spotify">${SERVICE_ICONS.spotify}</a>` : ''}
-          <a href="${appleMusicLink(album)}" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Apple Music">${SERVICE_ICONS.apple}</a>
-          ${album.links?.bandcamp ? `<a href="${album.links.bandcamp}" target="_blank" rel="noopener" aria-label="Listen on Bandcamp" title="Bandcamp">${SERVICE_ICONS.bandcamp}</a>` : ''}
-        </div>
+        ${album.spotifyLink ? `<a class="saved-service-btn" href="${album.spotifyLink}" target="_blank" rel="noopener">${SERVICE_ICONS.spotify}Spotify</a>` : ''}
+        <a class="saved-service-btn" href="${appleMusicLink(album)}" target="_blank" rel="noopener">${SERVICE_ICONS.apple}Apple Music</a>
+        ${album.links?.bandcamp ? `<a class="saved-service-btn" href="${album.links.bandcamp}" target="_blank" rel="noopener">${SERVICE_ICONS.bandcamp}Bandcamp</a>` : ''}
         <button class="saved-share-btn" data-id="${id}">Share</button>
         <button class="saved-remove-btn" data-id="${id}">Remove</button>
       </div>

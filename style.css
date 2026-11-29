@@ -258,40 +258,47 @@ body {
     gap: 6px;
     flex-shrink: 0;
 }
-/* Service logos: quiet until you point at them */
-.saved-listen {
-    display: flex;
-    justify-content: flex-end;
-    gap: 8px;
-}
-.saved-listen a {
-    display: block;
-    line-height: 0;
-    filter: grayscale(1);
-    opacity: 0.55;
-    transition: filter 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
-}
-.saved-listen a:hover,
-.saved-listen a:focus-visible {
-    filter: none;
-    opacity: 1;
-    transform: translateY(-1px);
-}
-.saved-listen svg { width: 24px; height: 24px; display: block; }
-.saved-share-btn {
-    background: transparent;
-    border: 1px solid #8281FE;
-    color: var(--accent-ink);
+/* Listen buttons in Saved Albums: white, with the service logo and name (same look as "Listen on" in articles) */
+.saved-service-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--surface-solid);
+    border: 1px solid var(--line);
+    color: var(--ink);
+    text-decoration: none;
     border-radius: 6px;
-    padding: 4px 10px;
-    font-family: inherit;
-    font-size: 0.75em;
+    padding: 4px 10px 4px 6px;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    white-space: nowrap;
+    transition: border-color 0.2s ease;
+}
+.saved-service-btn svg {
+    width: 16px;
+    height: 16px;
+    flex: none;
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+.saved-service-btn:hover { border-color: var(--accent); }
+.saved-service-btn:hover svg,
+.saved-service-btn:active svg { opacity: 1; }
+/* Share matches the listen buttons: white, with a purple border on hover */
+.saved-share-btn {
+    background: var(--surface-solid);
+    border: 1px solid var(--line);
+    color: var(--ink);
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-family: var(--sans);
+    font-size: 0.78rem;
     cursor: pointer;
     margin: 0;
     white-space: nowrap;
-    transition: all 0.15s;
+    transition: border-color 0.2s ease, color 0.2s ease;
 }
-.saved-share-btn:hover { background: #8281FE; color: #fff; }
+.saved-share-btn:hover { border-color: var(--accent); }
 .saved-remove-btn {
     background: transparent;
     border: 1px solid var(--line-strong);
@@ -1009,3 +1016,6 @@ footer a:hover {
 .result-meta, .result-source, .listen-on-label, .listen-name, #main-text .hero-sub {
     font-family: var(--sans);
 }
+
+/* Phones draw a grey/blue box over anything tapped; our buttons have their own press feedback */
+a, button, .genre-pill, [role="button"] { -webkit-tap-highlight-color: transparent; }
