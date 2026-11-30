@@ -269,4 +269,19 @@ function build() {
   console.log("Albums per genre page:", genreCounts)
 }
 
+// Refresh the home feed between the markers in index.html
+function buildHomeFeed() {
+  const { renderHomeFeed } = require("../lib/render.js")
+  const file = path.join(ROOT, "index.html")
+  const html = fs.readFileSync(file, "utf8")
+  const start = "<!-- home-feed:start -->"
+  const end = "<!-- home-feed:end -->"
+  const i = html.indexOf(start)
+  const j = html.indexOf(end)
+  if (i < 0 || j < 0) return console.log("Home feed: markers not found in index.html")
+  fs.writeFileSync(file, html.slice(0, i + start.length) + "\n" + renderHomeFeed() + "\n" + html.slice(j))
+  console.log("Home feed: updated")
+}
+
 build()
+buildHomeFeed()

@@ -37,7 +37,7 @@ jobs:
         run: |
           git config user.name "waxriffle-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/pool.json data/site sitemap.xml sitemaps robots.txt
+          git add data/pool.json data/site sitemap.xml sitemaps robots.txt index.html
           git diff --cached --quiet && exit 0
           git commit -m "Update album pool"
           # Someone may have pushed while this ran (the run takes ~30 minutes).
@@ -49,7 +49,7 @@ jobs:
             git reset --hard origin/main
             cp "$RUNNER_TEMP/pool.json" data/pool.json
             node scripts/build-pages.js
-            git add data/pool.json data/site sitemap.xml sitemaps robots.txt
+            git add data/pool.json data/site sitemap.xml sitemaps robots.txt index.html
             git commit -m "Update album pool"
           fi
           git push origin HEAD:main
