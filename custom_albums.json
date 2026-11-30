@@ -350,7 +350,8 @@
         "image": "https://i.scdn.co/image/ab67616d0000b27369add4456807121c9cefd39f",
         "spotifyLink": "https://open.spotify.com/album/4DddXSivLz9nLJAc9dg7TJ",
         "links": {
-            "appleMusic": "https://music.apple.com/us/album/a-la-altura-visionary-mexican-music-1977-1999-volume-1/6815008377"
+            "appleMusic": "https://music.apple.com/us/album/a-la-altura-visionary-mexican-music-1977-1999-volume-1/6815008377",
+            "bandcamp": "https://lightintheattic.bandcamp.com/album/a-la-altura-visionary-mexican-music-1977-1999-volume-1"
         },
         "show": "Worldwide FM",
         "host": "Coco Maria",
@@ -2616,5 +2617,64 @@
             "bandcamp": "https://emahoytsegemariamgebru.bandcamp.com/album/spielt-eigen-kompositionen"
         },
         "editorsPick": true
+    },
+    {
+        "title": "הכל על האש",
+        "artist": "DJ Mesh",
+        "year": 2026,
+        "genre": "Hip Hop",
+        "styles": [
+            "Hip Hop",
+            "Israeli Rap"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273449a0a124e49c8646f058314",
+        "spotifyLink": "https://open.spotify.com/album/3QAvi0FvYevUUI700ONF1M",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/%D7%94%D7%9B%D7%9C-%D7%A2%D7%9C-%D7%94%D7%90%D7%A9/6825341218"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/038",
+        "newsletterIssue": "038",
+        "pickedDate": "2026-11-29"
+    },
+    {
+        "title": "Before We Spoke",
+        "artist": "Osamu Fukuzawa, edbl",
+        "year": 2026,
+        "genre": "Jazz, Hip Hop, Funk / Soul",
+        "styles": [
+            "Neo Soul",
+            "Beats",
+            "Jazz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2733b9b2f29e7aaea16a60c0d7e",
+        "spotifyLink": "https://open.spotify.com/album/60gjXxXZakHrksy7adxAzP",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/before-we-spoke-feat-edbl/6773946029",
+            "bandcamp": "https://wearestereofox.bandcamp.com/album/before-we-spoke"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/038",
+        "newsletterIssue": "038",
+        "pickedDate": "2026-11-29"
+    },
+    {
+        "title": "In My Expert Opinion",
+        "artist": "Lord Sko, CARRTOONS",
+        "year": 2026,
+        "genre": "Hip Hop",
+        "styles": [
+            "Hip Hop",
+            "Jazzy Hip-Hop"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273687f83a90032d46e11a97d3b",
+        "spotifyLink": "https://open.spotify.com/album/785uWE9G5H0mbdcGcLf5oC",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/in-my-expert-opinion/6836050091"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/038",
+        "newsletterIssue": "038",
+        "pickedDate": "2026-11-29"
     }
 ]

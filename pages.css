@@ -769,3 +769,14 @@ body.light-page {
 .pick-listen a:hover .listen-icon,
 .pick-listen a:focus-visible .listen-icon,
 .pick-listen a:active .listen-icon { opacity: 1; }
+
+/* Album page write-up from Editor's Picks / Magazine / Artist Picks */
+.about-album { text-align: left; }
+.about-album h2 { text-align: center; }
+.album-story p { margin: 0 0 1em; }
+.about-album .album-facts {
+    font-family: var(--sans);
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-top: 4px;
+}

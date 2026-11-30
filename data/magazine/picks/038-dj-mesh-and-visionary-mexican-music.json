@@ -1,0 +1,49 @@
+{
+  "issue": "038",
+  "slug": "038-dj-mesh-and-visionary-mexican-music",
+  "date": "2026-11-29",
+  "title": "DJ Mesh's all-star rap album, visionary Mexican music, Osamu Fukuzawa meets edbl, and Lord Sko",
+  "description": "Four new records: DJ Mesh's Hakol Al HaEsh, the A La Altura compilation of visionary Mexican music, Osamu Fukuzawa and edbl's Before We Spoke, and Lord Sko and CARRTOONS' In My Expert Opinion.",
+  "author": "Nir Hasson",
+  "intro": [
+    "Four records this week, from a Tel Aviv beatmaker's all-star rap album to a deep dive into Mexico's experimental underground, by way of a piano-and-beats collaboration between Tokyo and London and a jazzy rap record from one of my favorite producers."
+  ],
+  "albums": [
+    {
+      "slug": "dj-mesh-הכל-על-האש",
+      "spotify": "3QAvi0FvYevUUI700ONF1M",
+      "label": "Helicon",
+      "text": [
+        "Hakol Al HaEsh (Everything on the Fire) is the new album from DJ Mesh, who handles all the beats and the excellent production, while some of the most prominent rappers in Israel take the mic, among them Peled, Shanan Street, Swisa, Teddy Neguse and Eden Derso.",
+        "There are also a few tracks where Mesh steps out on his own, like \"Shekel LaGram\" and the short skit \"Zocher\", which is a shame to hear for only half a minute. Eleven tracks in all, released on Helicon."
+      ]
+    },
+    {
+      "slug": "various-artists-a-la-altura-visionary-mexican-music-1977-1999-volume-1",
+      "bandcamp": "986771538",
+      "label": "Light in the Attic",
+      "text": [
+        "A La Altura: Visionary Mexican Music 1977-1999 is a project devoted to tribal, experimental and avant-garde music from Mexico in the last decades of the 20th century. The title, A La Altura (\"to the heights\"), comes from the musicians' aspiration to raise the listener's consciousness and to elevate the art itself.",
+        "The music blends classical minimalism, ambient, new age and free jazz, and some of the pieces bring modern electronic instruments and acoustic instruments together with ancient traditional ones. Twelve tracks, from \"Viento De Lluvia\" to the closing \"Ascenso\", released by Light in the Attic."
+      ]
+    },
+    {
+      "slug": "osamu-fukuzawa-edbl-before-we-spoke",
+      "bandcamp": "801159361",
+      "label": "Stereofox Records",
+      "text": [
+        "A collaboration between the Japanese pianist and composer Osamu Fukuzawa and the British producer edbl. The music moves between jazz, beats and neo-soul, built on Fukuzawa's delicate piano playing alongside edbl's groove-driven production, with guest vocalists including India Blue, Iyamah and Robyn Florence.",
+        "The album is called Before We Spoke, and the title describes how it was made: the two barely exchanged a word before recording, and the musical ideas flowed naturally between Tokyo and London until they came together as a full album."
+      ]
+    },
+    {
+      "slug": "lord-sko-carrtoons-in-my-expert-opinion",
+      "spotify": "785uWE9G5H0mbdcGcLf5oC",
+      "text": [
+        "A joint album from the rapper Lord Sko and CARRTOONS, who is, to my ears, one of the best producers around. Ten rap songs over jazzy, funky production.",
+        "It runs from the title track and \"Heatwave\" through \"Sky Ferreira\", \"Blue Magic\" and \"Lounge\" to the closing \"Jimmy's Corner\"."
+      ]
+    }
+  ],
+  "more": []
+}
