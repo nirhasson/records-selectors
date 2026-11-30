@@ -30,7 +30,7 @@ Backend (Node/Express, `server.js`, `api/`) proxies the Discogs API — fetching
 - `custom_albums.json` holds a small hand-picked fallback/seed set.
 - Solo/indie project: no named partner stores, DJs, or collectors to credit; no monetization currently in place.
 - Google Tag Manager is installed for analytics.
-- Contact: waxriffle@gmail.com.
+- Contact: hello@wax-riffle.com (forwards to waxriffle@gmail.com via ImprovMX). Form submissions still go to waxriffle@gmail.com through FormSubmit.
 
 ## Evidence on Hand
 No usage numbers, testimonials, case studies, or press exist. Future work must not fabricate any of these or imply named store/DJ/collector partnerships — none are confirmed.

@@ -1142,3 +1142,6 @@ a, button, .genre-pill, [role="button"] { -webkit-tap-highlight-color: transpare
     .home-strip-title { font-size: 14px; }
     .home-strip-artist { font-size: 12px; }
 }
+
+/* Saved is a link on inner pages, a button on the home page */
+a#saved-counter { text-decoration: none; }

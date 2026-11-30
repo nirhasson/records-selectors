@@ -416,6 +416,7 @@ function showHomeScreen() {
 }
 // --- end Saved albums ---
 
+const sessionOpenSaved = location.hash === '#saved';
 document.addEventListener("DOMContentLoaded", function () {
   console.log("📌 Document is fully loaded");
 
@@ -429,7 +430,9 @@ document.addEventListener("DOMContentLoaded", function () {
   document.getElementById('back-from-saved').addEventListener('click', () => history.back());
 
   // Browser Back/Forward: show whatever screen that history entry holds
-  history.replaceState({ screen: 'home' }, '');
+  history.replaceState({ screen: 'home' }, '', location.hash === '#saved' ? location.pathname + location.search : undefined);
+  // Coming from the Saved link on an inner page (/#saved)
+  if (sessionOpenSaved) showSavedScreen();
   window.addEventListener('popstate', (event) => {
     const state = event.state || { screen: 'home' };
     if (state.screen === 'album' && state.album) updateUI(state.album, true);
