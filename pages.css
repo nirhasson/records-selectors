@@ -780,3 +780,5 @@ body.light-page {
     color: var(--muted);
     margin-top: 4px;
 }
+/* Article section headings (featured album, the list) */
+.mag-featured > h2, .mag-list > h2 { margin-bottom: 4px; }

@@ -2676,5 +2676,107 @@
         "newsletterUrl": "https://nirhasson.substack.com/p/038",
         "newsletterIssue": "038",
         "pickedDate": "2026-11-29"
+    },
+    {
+        "title": "Drukqs",
+        "artist": "Aphex Twin",
+        "year": 2001,
+        "genre": "Electronic",
+        "styles": [
+            "IDM",
+            "Drill n Bass",
+            "Ambient",
+            "Modern Classical"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2732f175ac7dee768cefd14a01c",
+        "spotifyLink": "https://open.spotify.com/album/2oJo7cB45gMVuRsaWNwDq2",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/drukqs/282559693"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "Selected Ambient Works 85-92",
+        "artist": "Aphex Twin",
+        "year": 1992,
+        "genre": "Electronic",
+        "styles": [
+            "Ambient",
+            "Techno",
+            "IDM"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27338906032688bb13b135ce19a",
+        "spotifyLink": "https://open.spotify.com/album/7aNclGRxTysfh6z0d8671k",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/selected-ambient-works-85-92/1668862636"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "Selected Ambient Works Volume II",
+        "artist": "Aphex Twin",
+        "year": 1994,
+        "genre": "Electronic",
+        "styles": [
+            "Ambient",
+            "Experimental"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2738155dc4dae262f31d39d8296",
+        "spotifyLink": "https://open.spotify.com/album/2SZZihZiCsFo87NKxDfxlH",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/selected-ambient-works-volume-ii-expanded-edition/1749665545"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "...I Care Because You Do",
+        "artist": "Aphex Twin",
+        "year": 1995,
+        "genre": "Electronic",
+        "styles": [
+            "IDM",
+            "Techno",
+            "Acid"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2734bcecb123363f1f0f869257c",
+        "spotifyLink": "https://open.spotify.com/album/6TmEZKJtPJ9mPsMBmyteCE",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/i-care-because-you-do/281829991"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "Richard D. James Album",
+        "artist": "Aphex Twin",
+        "year": 1996,
+        "genre": "Electronic",
+        "styles": [
+            "IDM",
+            "Drill n Bass",
+            "Jungle"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2731298f1ce7b0e4fb6a3caba57",
+        "spotifyLink": "https://open.spotify.com/album/77Lae5VorRCNpgZFMW8yRO",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/richard-d-james-album/281111401"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "Syro",
+        "artist": "Aphex Twin",
+        "year": 2014,
+        "genre": "Electronic",
+        "styles": [
+            "IDM",
+            "Acid",
+            "Electro"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2736ea96ba633bead24af562890",
+        "spotifyLink": "https://open.spotify.com/album/4mwrMLVKo940qLFXEIef4w",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/syro/911319255"
+        },
+        "editorsPick": true
     }
 ]

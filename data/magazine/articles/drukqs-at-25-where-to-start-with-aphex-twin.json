@@ -1,0 +1,61 @@
+{
+  "slug": "drukqs-at-25-where-to-start-with-aphex-twin",
+  "title": "Drukqs at 25: where to start with Aphex Twin",
+  "description": "Twenty-five years after Drukqs, a short guide to Aphex Twin: who he is, why he matters, and five albums to start with.",
+  "date": "2026-11-30",
+  "author": "Nir Hasson",
+  "intro": [
+    "Twenty-five years ago, Aphex Twin released Drukqs, a sprawling, 30-track double album that has only grown in stature since. It's the perfect excuse to go back to the man behind it, and to the records that make the best way in.",
+    "Aphex Twin is Richard D. James, born in Ireland in 1971 and raised in Cornwall, at the far south-western tip of England. He started making music as a teenager and has released it under a long list of names, among them AFX, Polygon Window and Caustic Window.",
+    "What makes him special is range. James can write an ambient piece so gentle it feels like a half-remembered dream, then follow it with drums so fast and fractured they sound like a machine having a fit. Beauty and mischief, melody and chaos, often in the same track. More than almost anyone, he showed that electronic music could be something you sit and listen to closely, not only something you dance to, and you can hear his influence across ambient, techno and experimental music to this day."
+  ],
+  "featured": {
+    "heading": "Drukqs, 25 years on",
+    "slug": "aphex-twin-drukqs",
+    "spotify": "2oJo7cB45gMVuRsaWNwDq2",
+    "text": [
+      "Drukqs came out on 22 October 2001 on Warp: 30 tracks and about 100 minutes of music. Frantic, splintered drum programming sits right next to delicate piano pieces, at least 13 of them, played not by hand but by a computer-controlled Yamaha Disklavier that James programmed with sequencers.",
+      "The story behind it is very Aphex. James had left an MP3 player full of unreleased tracks on a plane, and putting the album out was partly a way to get ahead of a leak. It was also meant to close out his contract with Warp, and it turned out to be his last Aphex Twin album for 13 years.",
+      "It's a lot to take in at once, but it has aged beautifully. The short piano piece \"Avril 14th\" has become his best-known track, and Kanye West built \"Blame Game\" around it in 2010. For the anniversary, Warp has reissued Drukqs on vinyl, CD and cassette, with five previously unreleased tracks, including alternate versions of \"Avril 14th\"."
+    ]
+  },
+  "listHeading": "5 albums to start with",
+  "albums": [
+    {
+      "slug": "aphex-twin-selected-ambient-works-85-92",
+      "spotify": "7aNclGRxTysfh6z0d8671k",
+      "text": [
+        "This is one of my favorite albums, full stop, and a record that shaped a whole generation of producers, DJs and musicians. His debut, built from tracks he made as a teenager and released in 1992 on Apollo, the ambient offshoot of the Belgian label R&S.",
+        "Warm synth melodies over soft, rolling beats, recorded on gear that was far from perfect, and somehow that is part of the magic: it sounds intimate, like music made alone in a bedroom late at night. More than 30 years on, \"Xtal\", \"Ageispolis\" and \"Heliosphan\" still sound like nothing else, and every time I put it on I hear something new. If you only try one Aphex Twin album, make it this one."
+      ]
+    },
+    {
+      "slug": "aphex-twin-selected-ambient-works-volume-ii",
+      "spotify": "2SZZihZiCsFo87NKxDfxlH",
+      "text": [
+        "Released on Warp in 1994 and almost entirely beatless: long, hazy pieces that feel more like weather than songs. It asks for patience and pays it back. In 2016 Pitchfork ranked it the second-greatest ambient album of all time."
+      ]
+    },
+    {
+      "slug": "aphex-twin-i-care-because-you-do",
+      "spotify": "6TmEZKJtPJ9mPsMBmyteCE",
+      "text": [
+        "The bridge between the dreamy early records and the harder, faster sound that followed. Acid lines, brittle drums and strange, beautiful melodies, with a painting of his own face on the cover, an image he would keep coming back to."
+      ]
+    },
+    {
+      "slug": "aphex-twin-richard-d-james-album",
+      "spotify": "77Lae5VorRCNpgZFMW8yRO",
+      "text": [
+        "His most immediate record: hyperactive drill 'n' bass rhythms wrapped around lush strings and almost childlike melodies, released on Warp in 1996. \"Girl/Boy Song\" is the place to begin."
+      ]
+    },
+    {
+      "slug": "aphex-twin-syro",
+      "spotify": "4mwrMLVKo940qLFXEIef4w",
+      "text": [
+        "The comeback, 13 years after Drukqs, announced in true Aphex style with a blimp over London and a tracklist posted on the dark web. Funky, playful and dense with detail, it won the Grammy for Best Dance/Electronic Album in 2015, and it's the friendliest way into his later work."
+      ]
+    }
+  ]
+}
