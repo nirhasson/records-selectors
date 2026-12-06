@@ -782,3 +782,26 @@ body.light-page {
 }
 /* Article section headings (featured album, the list) */
 .mag-featured > h2, .mag-list > h2 { margin-bottom: 4px; }
+
+/* Article text sections, members list and books */
+.mag-members { margin: 8px 0 0; display: grid; gap: 14px; }
+.mag-members > div { padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.mag-members dt { font-size: 1.15rem; color: var(--ink-strong); margin-bottom: 4px; }
+.mag-members dd { margin: 0; font-family: var(--serif); font-size: 1.02rem; line-height: 1.55; color: var(--text); }
+.book-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 14px; }
+.book { padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.book p { margin: 0; }
+.book-title { font-size: 1.2rem; color: var(--ink-strong); line-height: 1.2; }
+.book-meta { font-family: var(--sans); font-size: .85rem; color: var(--muted); margin-top: 4px !important; }
+.book-text { font-family: var(--serif); font-size: 1.02rem; line-height: 1.55; color: var(--text); margin-top: 10px !important; }
+.book-link { display: inline-block; margin-top: 12px; font-family: var(--sans); font-size: .9rem; color: var(--accent-ink); text-decoration: none; border: 1px solid var(--line-strong); border-radius: 999px; padding: 6px 14px; transition: border-color .2s; }
+.book-link:hover { border-color: var(--accent); }
+.book-disclosure { font-family: var(--sans); font-size: .8rem; color: var(--faint); margin-top: 14px; }
+
+/* Photos inside articles */
+.mag-figure { margin: 28px 0 8px; }
+.mag-section > .mag-figure { margin: 0 0 28px; }
+.mag-figure img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.mag-figure figcaption { margin-top: 8px; font-family: var(--sans); font-size: .8rem; line-height: 1.4; color: var(--muted); }
+.mag-credit { color: var(--faint); }
+.mag-credit a { color: inherit; text-decoration: underline; text-decoration-color: var(--line-strong); }

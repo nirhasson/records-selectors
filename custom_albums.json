@@ -2778,5 +2778,125 @@
             "appleMusic": "https://music.apple.com/us/album/syro/911319255"
         },
         "editorsPick": true
+    },
+    {
+        "title": "Enter The Wu-Tang (36 Chambers)",
+        "artist": "Wu-Tang Clan",
+        "year": 1993,
+        "genre": "Hip Hop",
+        "styles": [
+            "Boom Bap",
+            "Hardcore Hip-Hop"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2730f0b0557b1583e219357783c",
+        "spotifyLink": "https://open.spotify.com/album/7otEvlhYLzpqiaxq3dT4Lg",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/enter-the-wu-tang-36-chambers/1746566237"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "Tical",
+        "artist": "Method Man",
+        "year": 1994,
+        "genre": "Hip Hop",
+        "styles": [
+            "Boom Bap",
+            "Hardcore Hip-Hop"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2737c260658bbca551489ef8975",
+        "spotifyLink": "https://open.spotify.com/album/26RDYvX2sIuiEUhqVPkNaf",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/tical-2000-judgement-day/1443170020"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "Return To The 36 Chambers: The Dirty Version",
+        "artist": "Ol' Dirty Bastard",
+        "year": 1995,
+        "genre": "Hip Hop",
+        "styles": [
+            "Boom Bap",
+            "Hardcore Hip-Hop"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273942b4029fa54f0b44591a133",
+        "spotifyLink": "https://open.spotify.com/album/4tI4WJdTN5MzDMRMl2i7VR",
+        "links": {},
+        "editorsPick": true
+    },
+    {
+        "title": "Only Built 4 Cuban Linx...",
+        "artist": "Raekwon",
+        "year": 1995,
+        "genre": "Hip Hop",
+        "styles": [
+            "Boom Bap",
+            "Mafioso Rap"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2733a744c7af20fda6eefa2fadf",
+        "spotifyLink": "https://open.spotify.com/album/7btiyhWzUfzxN3ijSiBpC8",
+        "links": {},
+        "editorsPick": true
+    },
+    {
+        "title": "Liquid Swords",
+        "artist": "GZA",
+        "year": 1995,
+        "genre": "Hip Hop",
+        "styles": [
+            "Boom Bap",
+            "Hardcore Hip-Hop"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27384b6abc19fb31fb382378bbc",
+        "spotifyLink": "https://open.spotify.com/album/3k8xoyOXkGgZxUKgpmxz4P",
+        "links": {},
+        "editorsPick": true
+    },
+    {
+        "title": "Wu-Tang Forever",
+        "artist": "Wu-Tang Clan",
+        "year": 1997,
+        "genre": "Hip Hop",
+        "styles": [
+            "Boom Bap",
+            "Hardcore Hip-Hop"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27377e8e20e0ac6182f94654a23",
+        "spotifyLink": "https://open.spotify.com/album/4r3TaXjF2b1qwCpxjIpW43",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/wu-tang-forever/1568606477"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "Supreme Clientele",
+        "artist": "Ghostface Killah",
+        "year": 2000,
+        "genre": "Hip Hop",
+        "styles": [
+            "Boom Bap"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2733d58f24bac130db263b3e4ae",
+        "spotifyLink": "https://open.spotify.com/album/7eaQqVyq6xzAVgsxSzSP83",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/supreme-clientele/193017131"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "The W",
+        "artist": "Wu-Tang Clan",
+        "year": 2000,
+        "genre": "Hip Hop",
+        "styles": [
+            "Boom Bap"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273c9ca9a87fdd48578fc0144ec",
+        "spotifyLink": "https://open.spotify.com/album/2WU4hhnp2kjPckmjqdL1RT",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/the-w/1442977926"
+        },
+        "editorsPick": true
     }
 ]

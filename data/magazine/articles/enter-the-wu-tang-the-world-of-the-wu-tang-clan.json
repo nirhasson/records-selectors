@@ -1,0 +1,196 @@
+{
+  "slug": "enter-the-wu-tang-the-world-of-the-wu-tang-clan",
+  "title": "Enter the Wu-Tang: the amazing world of the Wu-Tang Clan",
+  "description": "A short guide to the Wu-Tang Clan: how nine rappers from Staten Island changed hip-hop, who's who in the group, the philosophy behind it, the albums to start with and the books to go deeper.",
+  "date": "2026-12-06",
+  "author": "Nir Hasson",
+  "intro": [
+    "In November 1993, nine rappers from Staten Island released Enter the Wu-Tang (36 Chambers), and hip-hop was never quite the same. Dusty, menacing beats, dialogue lifted from kung fu films, and nine voices that sounded nothing alike, all fighting over the same microphone.",
+    "More than 30 years later, the Wu-Tang Clan is still a world of its own: a crew, a philosophy, a business plan and a W logo you can spot on T-shirts all over the world. Here is a short way in: where they came from, who's who, what they believe in, the albums to start with, and a few books for anyone who wants to go deeper."
+  ],
+  "sections": [
+    {
+      "heading": "How it started",
+      "text": [
+        "The Wu-Tang Clan came together in 1992 in Staten Island, the quietest of New York's five boroughs, which the group renamed Shaolin. The driving force was RZA, a young producer with a plan, who brought in his cousins GZA and Ol' Dirty Bastard and six more MCs from the neighborhood.",
+        "The name comes from Shaolin and Wu Tang, a 1983 kung fu film. Their first single, \"Protect Ya Neck\", came out independently and built enough of a buzz to land them a deal with Loud Records. RZA negotiated terms that were unheard of at the time: the Clan signed as a group, but each member was free to sign a solo deal with any label he wanted. Within a few years Method Man was at Def Jam, GZA at Geffen and Raekwon at Loud, each a star in his own right, and each one bringing the others along on his records."
+      ]
+    },
+    {
+      "heading": "Who's who",
+      "items": [
+        {
+          "name": "RZA",
+          "text": "The architect. Producer, leader and the mind behind the sound: grimy drums, dusty soul samples, off-kilter piano loops and kung fu dialogue."
+        },
+        {
+          "name": "GZA",
+          "text": "The Genius. Cool, precise and cerebral, with verses built like a game of chess."
+        },
+        {
+          "name": "Ol' Dirty Bastard",
+          "text": "Pure, unpredictable energy. Half singing, half shouting, entirely one of a kind. He died in 2004, at just 35."
+        },
+        {
+          "name": "Method Man",
+          "text": "The charismatic one, with the smoky voice and the hooks. The first member to release a solo album after the debut, and later an actor too."
+        },
+        {
+          "name": "Raekwon",
+          "text": "The Chef. Crime stories told with the detail and drama of a mafia film."
+        },
+        {
+          "name": "Ghostface Killah",
+          "text": "Tony Starks. Emotional, surreal and impossible to imitate, and the owner of one of the strongest solo careers in the group."
+        },
+        {
+          "name": "Inspectah Deck",
+          "text": "Often the quietest member, but his opening verse on \"Triumph\" is one of the most quoted in hip-hop."
+        },
+        {
+          "name": "U-God",
+          "text": "Golden Arms. The deep voice, and later the author of a memoir about life inside the group."
+        },
+        {
+          "name": "Masta Killa",
+          "text": "The last to join. He appears on just one track of the debut, \"Da Mystery of Chessboxin'\", and made it count."
+        }
+      ],
+      "after": [
+        "Cappadonna, a close collaborator from the early days, is often counted as the tenth member."
+      ],
+      "image": {
+        "src": "/images/magazine/wu-tang-clan-2007.jpg",
+        "width": 1400,
+        "height": 937,
+        "alt": "Members of the Wu-Tang Clan performing at Eurockéennes festival in 2007",
+        "caption": "On stage at Eurockéennes festival, France, 2007.",
+        "credit": "Festival Eurockéennes / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wu-Tang_Clan.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    },
+    {
+      "heading": "The philosophy",
+      "text": [
+        "The Wu-Tang world is built from three sources. From kung fu films, especially Hong Kong classics like The 36th Chamber of Shaolin, came a language of discipline, loyalty and secret skills: rhymes are swords, and the studio is a training hall. From the Five-Percent Nation, a movement founded in Harlem in the 1960s, came the coded vocabulary of knowledge, wisdom and mathematics that runs through their lyrics. And from chess, a way of thinking about strategy and patience.",
+        "Behind all of it is the idea of the clan: nine very different styles that are stronger together than apart. Even when everyone went off on solo careers, the plan was always to come back to the center."
+      ]
+    }
+  ],
+  "featured": {
+    "heading": "Where it all began",
+    "slug": "wu-tang-clan-enter-the-wu-tang-36-chambers",
+    "spotify": "7otEvlhYLzpqiaxq3dT4Lg",
+    "text": [
+      "Released on 9 November 1993 on Loud Records, Enter the Wu-Tang (36 Chambers) sounded like nothing else at the time. RZA produced it on a tight budget, and you can hear it: raw drums, dusty soul samples and snippets of kung fu films, with nine MCs trading verses as if they were in a duel.",
+      "Start with \"Protect Ya Neck\", \"Da Mystery of Chessboxin'\" and \"C.R.E.A.M.\", whose chorus, \"Cash rules everything around me\", travelled far beyond rap. The title itself is a nod to The 36th Chamber of Shaolin. It wasn't an overnight hit, but today it appears on just about every list of the greatest hip-hop albums ever made."
+    ]
+  },
+  "listHeading": "7 more albums to know",
+  "albums": [
+    {
+      "slug": "method-man-tical",
+      "spotify": "26RDYvX2sIuiEUhqVPkNaf",
+      "text": [
+        "The first solo album of the Wu era, released on Def Jam in 1994. RZA's beats are darker and murkier than on the debut, and Method Man rides them with total ease. \"Bring the Pain\" is the place to start."
+      ]
+    },
+    {
+      "slug": "ol-dirty-bastard-return-to-the-36-chambers-the-dirty-version",
+      "spotify": "4tI4WJdTN5MzDMRMl2i7VR",
+      "text": [
+        "Chaotic, funny and completely uninhibited. Nobody else could have made this record. \"Shimmy Shimmy Ya\" and \"Brooklyn Zoo\" capture ODB at his wildest."
+      ]
+    },
+    {
+      "slug": "raekwon-only-built-4-cuban-linx",
+      "spotify": "7btiyhWzUfzxN3ijSiBpC8",
+      "text": [
+        "Known as \"the Purple Tape\", after the color of its original cassette. A crime film in album form, with Ghostface Killah as co-star on almost every track, and one of the records that shaped the mafioso rap of the late 90s."
+      ]
+    },
+    {
+      "slug": "gza-liquid-swords",
+      "spotify": "3k8xoyOXkGgZxUKgpmxz4P",
+      "text": [
+        "Cold, precise and eerie, framed by dialogue from the samurai film Shogun Assassin. For many fans this is the best solo album the Clan ever produced."
+      ]
+    },
+    {
+      "slug": "wu-tang-clan-wu-tang-forever",
+      "spotify": "4r3TaXjF2b1qwCpxjIpW43",
+      "text": [
+        "The second group album, a double album from 1997 that went straight to number one in the US. Bigger and more ambitious than the debut, with strings creeping into RZA's beats. Start with \"Triumph\", opened by Inspectah Deck."
+      ]
+    },
+    {
+      "slug": "wu-tang-clan-the-w",
+      "spotify": "2WU4hhnp2kjPckmjqdL1RT",
+      "text": [
+        "The third group album, released in November 2000, and the most compact of the early ones: 13 tracks, tight and soulful. \"Gravel Pit\" was the hit, and \"I Can't Go to Sleep\", built around Isaac Hayes, is one of the most moving songs they ever made."
+      ]
+    },
+    {
+      "slug": "ghostface-killah-supreme-clientele",
+      "spotify": "7eaQqVyq6xzAVgsxSzSP83",
+      "text": [
+        "Ghostface at his most surreal: stream-of-consciousness lines that don't always make literal sense but always land, over warm, soulful beats. Released in 2000, it showed that the Wu story was far from over."
+      ]
+    }
+  ],
+  "closing": [
+    {
+      "heading": "Still standing",
+      "text": [
+        "The Clan never really stopped. In 2015 they pressed a single copy of the album Once Upon a Time in Shaolin, which was sold for $2 million and later bought by a crypto collective for about $4 million. In 2025 they released Black Samson, the Bastard Swordsman, and set out on Wu-Tang Forever: The Final Chamber, billed as their farewell tour, which carried on through 2026. And in November 2026 came another chapter, Black Samson: The Saga Continues. Wu-Tang, as they say, is forever."
+      ]
+    }
+  ],
+  "booksHeading": "Go deeper: 4 books",
+  "booksIntro": [
+    "For anyone who wants to know more, the Wu-Tang story is also on the shelf."
+  ],
+  "books": [
+    {
+      "title": "The Wu-Tang Manual",
+      "author": "RZA with Chris Norris",
+      "year": 2005,
+      "search": "The Wu-Tang Manual RZA",
+      "text": "The group's own guide, built like the album: four books of nine chambers each. Biographies of every member, the slang, the story of the W logo, and the films, comics and ideas behind it all."
+    },
+    {
+      "title": "The Tao of Wu",
+      "author": "RZA",
+      "year": 2009,
+      "search": "The Tao of Wu RZA",
+      "text": "More personal: part memoir, part spiritual advice, part poetry. RZA on the lessons and beliefs that shaped him and the Clan."
+    },
+    {
+      "title": "Raw: My Journey into the Wu-Tang",
+      "author": "U-God",
+      "year": 2018,
+      "search": "Raw My Journey into the Wu-Tang U-God",
+      "text": "The rise of the group, told from the inside by one of its founding members, including the less glamorous side of the story."
+    },
+    {
+      "title": "Chamber Music: About the Wu-Tang (in 36 Pieces)",
+      "author": "Will Ashon",
+      "year": 2018,
+      "search": "Chamber Music Wu-Tang Will Ashon",
+      "text": "A writer's take: 36 short chapters, one for each chamber, that use the debut album as a way into music, politics, power and race in America."
+    }
+  ],
+  "introImage": {
+    "src": "/images/magazine/wu-tang-clan-1990s.jpg",
+    "width": 1280,
+    "height": 720,
+    "alt": "The Wu-Tang Clan on stage in the 1990s, with the W logo behind them",
+    "caption": "The Wu-Tang Clan live in the 1990s.",
+    "credit": "MTV UK / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wu_Tang_Clan_concert,_c._1990s.png",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  }
+}
