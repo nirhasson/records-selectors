@@ -1,0 +1,48 @@
+{
+  "issue": "039",
+  "slug": "039-burial-fernando-gelbard-daniel-zamir-church-of-sound",
+  "date": "2026-12-06",
+  "title": "New Burial, Fernando Gelbard's Moog grooves, Daniel Zamir plays Matti Caspi and ten years of Church of Sound",
+  "description": "Four records for rainy days: Burial's Shy Occult, Fernando Gelbard's 1974 album Didi, Daniel Zamir's Matti Caspi tribute Caspijazz, and the Church of Sound live compilation Clapton Hymns Vol. 1.",
+  "author": "Nir Hasson",
+  "intro": [
+    "Four records for winter and rainy days: two long new tracks from Burial, a 1974 keyboard album from Argentina that I've had on repeat all week, a jazz tribute to one of Israel's great composers, and a live celebration of ten years of concerts in an East London church."
+  ],
+  "albums": [
+    {
+      "slug": "burial-shy-occult",
+      "bandcamp": "804949522",
+      "label": "Hyperdub",
+      "text": [
+        "My favorite electronic producer, Burial, has released two new tracks, and each one is a long piece of more than 13 minutes that brings together everything that makes his sound unique: a bit of dubstep, techno and ambient, with interesting vocal touches woven in.",
+        "\"Shy Occult\" and \"Laters\" add up to almost half an hour of wintry, minimal electronic music, released on Hyperdub."
+      ]
+    },
+    {
+      "slug": "fernando-gelbard-didi",
+      "spotify": "3QTy2vASHH3GWpotsFlVKP",
+      "text": [
+        "This album came out in 1974, but I've played it many times over the past week. Didi is the work of the Argentinian pianist, flautist and producer Fernando Gelbard, and it was performed entirely on electronic keyboards, mostly Moog and Fender Rhodes.",
+        "On it he blends bossa nova, Latin groove and African and tribal music, from the nine-minute title track \"Didi (Hola Didi)\" to \"Havana Nights\" and \"Chau Ambrosio\"."
+      ]
+    },
+    {
+      "slug": "daniel-zamir-כספיגאז",
+      "spotify": "0S9NxLoMcYjAGJM0rLzLl4",
+      "text": [
+        "Saxophonist Daniel Zamir pays tribute to Matti Caspi, one of the greatest composers in Israel. On his new album, Caspijazz, Zamir plays jazz arrangements of Caspi's songs and gives them a new reading in his own distinctive style.",
+        "Ten tracks and about an hour of music, including \"Yemei Binyamina\", \"Lakachta Et Yadi Beyadech\" and \"Shalom Aleichem\"."
+      ]
+    },
+    {
+      "slug": "various-artists-clapton-hymns-vol-1-10-years-of-church-of-sound-2016-2026",
+      "bandcamp": "2013832880",
+      "label": "Church of Sound",
+      "text": [
+        "Clapton Hymns Vol. 1: 10 Years of Church of Sound (2016 - 2026) celebrates a decade of the iconic concert series held at the church of St. James the Great in Hackney, East London. It brings together 12 live recordings chosen from an archive of more than 120 concerts, and captures the electric atmosphere of the church alongside a wide range of styles, from jazz and Afrobeat to bossa nova and soul.",
+        "The lineup features leading artists from the local and international scenes, among them Tony Allen, Moses Boyd, Jeff Parker, Lex Amor and many more."
+      ]
+    }
+  ],
+  "more": []
+}

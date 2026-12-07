@@ -2898,5 +2898,83 @@
             "appleMusic": "https://music.apple.com/us/album/the-w/1442977926"
         },
         "editorsPick": true
+    },
+    {
+        "title": "Shy Occult",
+        "artist": "Burial",
+        "year": 2026,
+        "genre": "Electronic",
+        "styles": [
+            "Dubstep",
+            "Ambient",
+            "Techno"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273cf0c5316cd6b09b4b270a308",
+        "spotifyLink": "https://open.spotify.com/album/7DYCyQSSJxT344qPKLLoiN",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/shy-occult-laters-ep/6841083305",
+            "bandcamp": "https://burial.bandcamp.com/album/shy-occult"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/039",
+        "newsletterIssue": "039",
+        "pickedDate": "2026-12-06"
+    },
+    {
+        "title": "Didi",
+        "artist": "Fernando Gelbard",
+        "year": 1974,
+        "genre": "Latin",
+        "styles": [
+            "Latin Jazz",
+            "Bossa Nova",
+            "Jazz-Funk"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273ecd021fbce4d0b00413e44e2",
+        "spotifyLink": "https://open.spotify.com/album/3QTy2vASHH3GWpotsFlVKP",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/didi-original-analog-master-bonus-tracks/399288069"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/039",
+        "newsletterIssue": "039",
+        "pickedDate": "2026-12-06"
+    },
+    {
+        "title": "כספיג'אז",
+        "artist": "Daniel Zamir",
+        "year": 2026,
+        "genre": "Jazz",
+        "styles": [
+            "Contemporary Jazz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27372fb2d7990d4474dbecb53e2",
+        "spotifyLink": "https://open.spotify.com/album/0S9NxLoMcYjAGJM0rLzLl4",
+        "links": {},
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/039",
+        "newsletterIssue": "039",
+        "pickedDate": "2026-12-06"
+    },
+    {
+        "title": "Clapton Hymns Vol. 1: 10 Years of Church of Sound (2016 - 2026)",
+        "artist": "Various Artists",
+        "year": 2026,
+        "genre": "Jazz",
+        "styles": [
+            "Afrobeat",
+            "Soul-Jazz",
+            "Spiritual Jazz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2733ad13a66e82941669b026db4",
+        "spotifyLink": "https://open.spotify.com/album/2e4U2ToTkimDJ7GCnjLoob",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/clapton-hymns-vol-1-10-years-of-church-of-sound-2016-2026/6801118924",
+            "bandcamp": "https://churchofsoundrecordings.bandcamp.com/album/clapton-hymns-vol-1-10-years-of-church-of-sound-2016-2026"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/039",
+        "newsletterIssue": "039",
+        "pickedDate": "2026-12-06"
     }
 ]
