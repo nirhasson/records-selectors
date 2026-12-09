@@ -55,6 +55,17 @@ const SERVICE_ICONS = {
   else start();
 })();
 const EASE_OUT = 'cubic-bezier(0.16, 1, 0.3, 1)';
+// Analytics (analytics.js). Safe to call before it loads or when it's blocked.
+const track = (event, params) => { if (window.wrTrack) window.wrTrack(event, params); };
+function albumParams(album) {
+  if (!album) return {};
+  const slug = album.pageUrl ? album.pageUrl.split('/').pop() : `${album.artist || ''} - ${album.title || ''}`;
+  return { album_slug: slug, album_genre: album.genre ? String(album.genre).split(',')[0].trim() : undefined, editors_pick: album.editorsPick ? 'yes' : 'no' };
+}
+// What started the current album search: the home button, Next Album, or an inner page's button (?go=)
+let findSource = 'home';
+let goSource = null; // set when an inner page sends the visitor here to find an album right away
+
 const wait = (ms) => new Promise(r => setTimeout(r, ms));
 
 // Restart a CSS animation class (works when the same class is added twice in a row)
@@ -101,6 +112,7 @@ function initGenreFilter() {
       }
       renderGenrePills();
       localStorage.setItem('waxriffle_genres', JSON.stringify([...selectedGenres]));
+      track('genre_filter', { genre, selected: genre === 'all' || selectedGenres.has(genre) ? 'yes' : 'no' });
     });
   });
 }
@@ -304,6 +316,7 @@ function toggleSave(album) {
     saved.unshift({ ...album, savedAt: Date.now() });
   }
   localStorage.setItem('waxriffle_saved', JSON.stringify(saved));
+  track(isAlbumSaved(album) ? 'save_album' : 'unsave_album', { ...albumParams(album), link_location: 'random_album' });
   updateSaveButton(album);
   updateSavedCounter();
   if (isAlbumSaved(album)) replayClass(document.getElementById('save-button'), 'pop');
@@ -366,7 +379,10 @@ function renderSavedList(animate = false) {
   list.querySelectorAll('.saved-share-btn').forEach(btn => {
     btn.addEventListener('click', async () => {
       const album = saved.find(a => getAlbumId(a) === btn.dataset.id);
-      if (album && (await shareAlbum(album)) === 'copied') flashCopied(btn, btn, 'Share');
+      if (!album) return;
+      const result = await shareAlbum(album);
+      track('share_album', { ...albumParams(album), method: result, link_location: 'saved' });
+      if (result === 'copied') flashCopied(btn, btn, 'Share');
     });
   });
 
@@ -381,6 +397,8 @@ function renderSavedList(animate = false) {
           { height: '0px', marginBottom: '-14px', paddingTop: '0px', paddingBottom: '0px' }],
           { duration: 200, easing: EASE_OUT, fill: 'forwards' }).finished;
       }
+      const removed = getSaved().find(a => getAlbumId(a) === btn.dataset.id);
+      track('unsave_album', { ...albumParams(removed), link_location: 'saved' });
       let saved = getSaved().filter(a => getAlbumId(a) !== btn.dataset.id);
       localStorage.setItem('waxriffle_saved', JSON.stringify(saved));
       updateSavedCounter();
@@ -445,6 +463,7 @@ document.addEventListener("DOMContentLoaded", function () {
   document.getElementById('share-button').addEventListener('click', async () => {
     if (!currentAlbum) return;
     const result = await shareAlbum(currentAlbum);
+    track('share_album', { ...albumParams(currentAlbum), method: result, link_location: 'random_album' });
     if (result === 'copied') flashCopied(document.getElementById('share-button'), document.getElementById('share-label'), 'Share');
   });
 
@@ -511,6 +530,9 @@ document.addEventListener("DOMContentLoaded", function () {
   if (exploreButton) {
     exploreButton.addEventListener('click', async function () {
       console.log("🔎 Exploring albums...");
+      findSource = goSource || 'home';
+      goSource = null;
+      track('find_album', { source: findSource, genre: [...selectedGenres].join(',') || 'all' });
       const albumData = await fetchAlbumData();
       if (albumData) {
         updateUI(albumData);
@@ -531,6 +553,8 @@ document.addEventListener("DOMContentLoaded", function () {
   if (exploreAgainButton) {
     exploreAgainButton.addEventListener('click', async () => {
       const originalText = exploreAgainButton.textContent;
+      findSource = 'next';
+      track('find_album', { source: 'next', genre: [...selectedGenres].join(',') || 'all' });
       const resultScreen = document.getElementById('result-screen');
       showResultError('');
       exploreAgainButton.textContent = "Loading...";
@@ -573,6 +597,8 @@ document.addEventListener("DOMContentLoaded", function () {
     }
     currentAlbum = albumData;
     markSeen(albumData);
+    if (window.wrSetAlbum) window.wrSetAlbum(albumParams(albumData));
+    if (!fromHistory) track('album_shown', { ...albumParams(albumData), source: findSource });
 
     document.getElementById('album-title').textContent = albumData.title || 'N/A';
     document.getElementById('album-artist').textContent = albumData.artist || 'N/A';
