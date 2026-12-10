@@ -448,7 +448,12 @@ document.addEventListener("DOMContentLoaded", function () {
   document.getElementById('back-from-saved').addEventListener('click', () => history.back());
 
   // Browser Back/Forward: show whatever screen that history entry holds
-  history.replaceState({ screen: 'home' }, '', location.hash === '#saved' ? location.pathname + location.search : undefined);
+  // ?go=<page> comes from the "Next random album" buttons on inner pages: find one right away
+  const params = new URLSearchParams(location.search);
+  const goParam = params.get('go');
+  params.delete('go');
+  const cleanUrl = location.pathname + (params.toString() ? '?' + params : '');
+  history.replaceState({ screen: 'home' }, '', location.hash === '#saved' || goParam ? cleanUrl : undefined);
   // Coming from the Saved link on an inner page (/#saved)
   if (sessionOpenSaved) showSavedScreen();
   window.addEventListener('popstate', (event) => {
@@ -541,6 +546,11 @@ document.addEventListener("DOMContentLoaded", function () {
         showExploreError('Could not load an album right now. Please try again.');
       }
     });
+  }
+
+  if (goParam && exploreButton && !sessionOpenSaved) {
+    goSource = 'from_' + goParam.replace(/[^a-z_]/g, '').slice(0, 20);
+    exploreButton.click();
   }
 
   function showResultError(message) {

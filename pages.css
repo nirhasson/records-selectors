@@ -805,3 +805,37 @@ body.light-page {
 .mag-figure figcaption { margin-top: 8px; font-family: var(--sans); font-size: .8rem; line-height: 1.4; color: var(--muted); }
 .mag-credit { color: var(--faint); }
 .mag-credit a { color: inherit; text-decoration: underline; text-decoration-color: var(--line-strong); }
+
+/* Save and Next under the listen links */
+.album-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 22px;
+}
+.page-save,
+.page-next {
+    font-family: "Jockey One", serif;
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.page-save {
+    background: transparent;
+    border: 2px solid var(--line-strong);
+    color: var(--muted);
+}
+.page-save:hover { border-color: var(--accent-ink); color: var(--accent-ink); }
+.page-save.saved { border-color: var(--accent-ink); color: var(--accent-ink); background: rgba(130,129,254,0.12); }
+.page-next {
+    border: 2px solid #8281FE;
+    color: var(--accent-ink) !important;
+}
+.page-next:hover { background: #8281FE; color: #fff !important; }
+.album-card .buy-link { display: table; margin: 18px auto 0; }
+
+.picks-strip .home-row-head h2 { margin: 0; }

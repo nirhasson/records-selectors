@@ -194,7 +194,8 @@ function build() {
   for (const genre of Object.keys(GENRES)) {
     const list = albums
       .filter((a) => albumMatchesGenres(a, [genre]))
-      .map((a) => ({ s: a.slug, t: a.title, a: a.artist, y: a.year, i: a.image }))
+      // st (styles) lets album pages find records that sound alike
+      .map((a) => ({ s: a.slug, t: a.title, a: a.artist, y: a.year, i: a.image, ...(a.stylesRaw?.length ? { st: a.stylesRaw } : {}) }))
     genreCounts[genre] = list.length
     writeLines(path.join(GENRES_DIR, `${genre}.json`), list)
   }
@@ -212,6 +213,20 @@ function build() {
     pages.push({ loc: "/picks", lastmod: latest })
     for (const issue of issues) pages.push({ loc: `/picks/${issue.slug}`, lastmod: issue.date })
   }
+  // Every album from an Editor's Picks issue, for the picks strip on album pages
+  const bySlug = new Map(albums.map((a) => [a.slug, a]))
+  const pickCards = []
+  const pickSeen = new Set()
+  for (const issue of [...issues].sort((a, b) => b.date.localeCompare(a.date))) {
+    for (const p of issue.albums || []) {
+      const a = bySlug.get(p.slug)
+      if (!a?.image || pickSeen.has(p.slug)) continue
+      pickSeen.add(p.slug)
+      pickCards.push({ s: a.slug, t: a.title, a: a.artist, i: a.image })
+    }
+  }
+  writeLines(path.join(SITE_DIR, "picks-strip.json"), pickCards)
+
   const artistsDir = path.join(ROOT, "data/magazine/artists")
   const artists = fs.existsSync(artistsDir)
     ? fs.readdirSync(artistsDir).filter((f) => f.endsWith(".json")).map((f) => readJson(path.join(artistsDir, f), null)).filter((a) => a && !a.hidden)

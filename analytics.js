@@ -55,8 +55,8 @@
   // Which part of the page a link sits in
   var AREAS = [
     [".site-nav", "nav"], [".logo-link", "logo"], [".crumbs", "breadcrumb"], [".site-footer", "footer"],
-    [".home-strip", "home_strip"], [".home-card", "home_card"], [".home-feed", "home_feed"],
-    [".discover-bar", "discover_bar"], [".album-actions", "album_card"], [".picks-strip", "picks_strip"],
+    [".picks-strip", "picks_strip"], [".home-strip", "home_strip"], [".home-card", "home_card"], [".home-feed", "home_feed"],
+    [".album-actions", "album_card"],
     [".more-by-artist", "more_by_artist"], [".related-albums", "related"], [".album-grid", "album_grid"],
     [".featured-in", "featured_in"], [".page-cta", "page_cta"]
   ]
