@@ -2977,5 +2977,88 @@
         "newsletterUrl": "https://nirhasson.substack.com/p/039",
         "newsletterIssue": "039",
         "pickedDate": "2026-12-06"
+    },
+    {
+        "title": "Burial",
+        "artist": "Burial",
+        "year": 2006,
+        "genre": "Electronic",
+        "styles": [
+            "Dubstep",
+            "Ambient"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27332abce1a6fbbae424caa8f0d",
+        "spotifyLink": "https://open.spotify.com/album/5ij6VfAkBwTa5Y3951PdAx",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/burial/1674002850"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "Untrue",
+        "artist": "Burial",
+        "year": 2007,
+        "genre": "Electronic",
+        "styles": [
+            "Dubstep",
+            "Ambient",
+            "UK Garage"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27355018696782c175bdbaa3b5d",
+        "spotifyLink": "https://open.spotify.com/album/1iRPiEYHIX2zpF8lkW54SK",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/untrue/893175779",
+            "bandcamp": "https://burial.bandcamp.com/album/untrue"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "Kindred EP",
+        "artist": "Burial",
+        "year": 2012,
+        "genre": "Electronic",
+        "styles": [
+            "Dubstep",
+            "Ambient",
+            "UK Garage"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2739bcaa26828a0fd75a155c357",
+        "spotifyLink": "https://open.spotify.com/album/1sioWGJ5khckhIzKklgH6t",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/kindred-ep/892543151"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "Rival Dealer",
+        "artist": "Burial",
+        "year": 2013,
+        "genre": "Electronic",
+        "styles": [
+            "Dubstep",
+            "Ambient"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273f59116c80dcfb541cccf9c9d",
+        "spotifyLink": "https://open.spotify.com/album/7GFyL8SD9F9uiUIkm3UjeW",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/rival-dealer-ep/893730102",
+            "bandcamp": "https://burial.bandcamp.com/album/burial"
+        },
+        "editorsPick": true
+    },
+    {
+        "title": "Tunes 2011-2019",
+        "artist": "Burial",
+        "year": 2019,
+        "genre": "Electronic",
+        "styles": [
+            "Dubstep",
+            "Ambient",
+            "UK Garage"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273c1a5e3a32474252e10a0a4c6",
+        "spotifyLink": "https://open.spotify.com/album/4X4cmhqFm50dk6LyTtLuv6",
+        "links": {},
+        "editorsPick": true
     }
 ]
