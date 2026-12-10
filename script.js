@@ -451,7 +451,9 @@ document.addEventListener("DOMContentLoaded", function () {
   // ?go=<page> comes from the "Next random album" buttons on inner pages: find one right away
   const params = new URLSearchParams(location.search);
   const goParam = params.get('go');
+  const goGenre = params.get('genre');
   params.delete('go');
+  params.delete('genre');
   const cleanUrl = location.pathname + (params.toString() ? '?' + params : '');
   history.replaceState({ screen: 'home' }, '', location.hash === '#saved' || goParam ? cleanUrl : undefined);
   // Coming from the Saved link on an inner page (/#saved)
@@ -550,6 +552,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (goParam && exploreButton && !sessionOpenSaved) {
     goSource = 'from_' + goParam.replace(/[^a-z_]/g, '').slice(0, 20);
+    // "Find more electronic albums" from an article: shuffle within that genre for this visit
+    // (shown on the genre buttons, not saved as the visitor's own choice)
+    if (goGenre && document.querySelector(`.genre-pill[data-genre="${CSS.escape(goGenre)}"]`) && goGenre !== 'all') {
+      selectedGenres.clear();
+      selectedGenres.add(goGenre);
+      renderGenrePills();
+    }
     exploreButton.click();
   }
 
