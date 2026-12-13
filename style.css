@@ -1145,3 +1145,33 @@ a, button, .genre-pill, [role="button"] { -webkit-tap-highlight-color: transpare
 
 /* Saved is a link on inner pages, a button on the home page */
 a#saved-counter { text-decoration: none; }
+
+/* Home: what WaxRiffle is, and questions (for first-time visitors and search) */
+.home-about {
+    max-width: 720px;
+    margin: 0 auto 56px;
+    padding-top: 36px;
+    border-top: 1px solid var(--line);
+    text-align: left;
+    font-family: var(--sans);
+    color: var(--text);
+    line-height: 1.6;
+}
+.home-about h2 { font-family: "Jockey One", serif; font-weight: 400; font-size: 24px; color: var(--ink-strong); margin: 0 0 12px; }
+.home-about h2 + p { margin-top: 0; }
+.home-about p { font-size: 16px; }
+.home-about a { color: var(--accent-ink); }
+.home-steps { padding-left: 20px; margin: 16px 0 20px; }
+.home-steps li { margin-bottom: 6px; }
+.home-about h2:not(:first-child) { margin-top: 32px; }
+.home-faq details {
+    border-bottom: 1px solid var(--line);
+    padding: 12px 0;
+}
+.home-faq summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--ink-strong);
+    list-style-position: inside;
+}
+.home-faq details p { margin: 8px 0 0; font-size: 15px; color: var(--muted); }
