@@ -8,6 +8,17 @@
     "Streaming put almost all the music in the world in your pocket, and somehow it's still easy to end up listening to the same twenty artists. Recommendation feeds are good at giving you more of what you already like. They're much less good at surprising you.",
     "I've been digging for music for years, on records, on radio, online, and the best finds almost never came from a feed. They came from a label I started following, a name in the credits, a DJ who played something I'd never heard, a stranger's record collection. Here are the methods that actually work for me, from the simplest to the deepest. None of them takes more than a few minutes to start."
   ],
+  "introImage": {
+    "src": "/images/magazine/technics-turntable.jpg",
+    "width": 1400,
+    "height": 1077,
+    "alt": "A Technics SL-1200 turntable seen from above, with a record on the platter",
+    "caption": "The Technics SL-1200, the turntable of DJs and radio studios.",
+    "credit": "piqsels / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Technics_SL-1200MK5_Direct_Drive_Turntable_System_with_Ortofon_cartridge_(2017-01-21_22.33.27_piqsels.com_en).jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
   "sections": [
     {
       "heading": "1. Follow labels, not only artists",
@@ -26,7 +37,7 @@
     {
       "heading": "3. Listen to radio shows and DJ mixes",
       "text": [
-        "A good DJ is the opposite of an algorithm: someone with deep knowledge and personal taste, who connects records you'd never think to put side by side. Online radio stations like NTS host hundreds of shows, each one a world of its own, and most of them keep their archives online with tracklists.",
+        "A good DJ is the opposite of an algorithm: someone with deep knowledge and personal taste, who connects records you'd never think to put side by side. Online radio stations like [NTS](https://www.nts.live) and [Worldwide FM](https://www.worldwidefm.net) host hundreds of shows, each one a world of its own, and most of them keep their archives online with tracklists.",
         "Find two or three shows you like and listen regularly. When a track stops you in your tracks, look it up in the tracklist and go listen to the whole album. Many of the albums on WaxRiffle were first heard on radio shows like these."
       ]
     },
@@ -64,7 +75,7 @@
     {
       "heading": "9. Ask artists what they listen to",
       "text": [
-        "Artists are some of the best diggers there are, and the music they love is often very different from the music they make. Interviews, \"records that changed my life\" lists and DJ sets by producers are full of surprises. On WaxRiffle, [Artist Picks](/artists) does exactly that: artists, DJs and producers share the albums they think everyone should hear."
+        "Artists are some of the best diggers there are, and the music they love is often very different from the music they make. Interviews, \"records that changed my life\" lists and DJ sets by producers are full of surprises."
       ]
     },
     {
