@@ -1,0 +1,50 @@
+{
+  "issue": "040",
+  "slug": "040-discoteca-tropicana-kutiman-mormor-atrip",
+  "date": "2026-12-13",
+  "title": "Brazilian disco from Discoteca Tropicana, Kutiman goes garage, MorMor's second album and ATRIP's debut",
+  "description": "Four new records: the groovy Discoteca Tropicana EP, Kutiman's electronic turn on You Will Shine, MorMor's No One Alive Will Listen and PLASTERBOY, the debut album from ATRIP.",
+  "author": "Nir Hasson",
+  "intro": [
+    "A new and exciting week, a week of hope for better days. To make it even better, here are a few beautiful new albums that came out recently: Brazilian disco, a new direction from Kutiman, and two records from the electronic side of London."
+  ],
+  "albums": [
+    {
+      "slug": "discoteca-tropicana-ep",
+      "spotify": "0mNivUH9j6NMLwaLSEFhcq",
+      "label": "Selva Discos",
+      "text": [
+        "An EP with four especially groovy songs from Discoteca Tropicana, a project that began when Kiko Costato met Zé Nigro, a producer and multi-instrumentalist with two Grammy awards who has worked with big names in Brazilian and international music, among them João Donato and Antonio Carlos.",
+        "The EP brings together the sounds and elements that shaped Brazilian disco, mixing swing, samba and boogie, with Estela Paixão, Heloá Holanda and Zola Star joining on vocals."
+      ]
+    },
+    {
+      "slug": "kutiman-you-will-shine",
+      "spotify": "3xA4st7WhQHI9r4j4b55AD",
+      "label": "Siyal Music",
+      "text": [
+        "Kutiman released his new album, You Will Shine, at the end of November. Here he goes somewhere different from the funk and psychedelic soul that ruled his last albums, and moves closer to electronic music: UK garage, house, a little drum and bass, all done with great taste.",
+        "Guests include Misha Sutherland on the title track, Jenny Penkin and Odeliya Ilouz."
+      ]
+    },
+    {
+      "slug": "mormor-no-one-alive-will-listen",
+      "bandcamp": "3178012674",
+      "label": "Promised Land Recordings",
+      "text": [
+        "The long-awaited second album from MorMor. Unlike his previous album from 2022, which he made on his own, this time he produced together with names like Hudson Mohawke, Jonathan Quarmby, John Keek and Caleb Laven.",
+        "MorMor sits on top of electronic productions and wraps them in his unique voice and in personal, exposed lyrics. Celeste joins him on \"Like Heaven\"."
+      ]
+    },
+    {
+      "slug": "atrip-plasterboy",
+      "spotify": "0cA8651b8WpTtatqBRXfQk",
+      "label": "TANZPARTEI",
+      "text": [
+        "PLASTERBOY is the debut album from ATRIP, an electronic music producer from South London. On it he blends a bit of house, techno, rap and breakbeat.",
+        "Listen especially to \"blue eyes\" and \"meant to be\"."
+      ]
+    }
+  ],
+  "more": []
+}

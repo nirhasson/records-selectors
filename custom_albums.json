@@ -3060,5 +3060,85 @@
         "spotifyLink": "https://open.spotify.com/album/4X4cmhqFm50dk6LyTtLuv6",
         "links": {},
         "editorsPick": true
+    },
+    {
+        "title": "EP",
+        "artist": "Discoteca Tropicana",
+        "year": 2026,
+        "genre": "Latin, Funk / Soul",
+        "styles": [
+            "Disco",
+            "Carimbó",
+            "Batucada",
+            "Funk"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273bffb4aed16c4d2945dfc716a",
+        "spotifyLink": "https://open.spotify.com/album/0mNivUH9j6NMLwaLSEFhcq",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/discoteca-tropicana-ep/6796220502"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/040",
+        "newsletterIssue": "040",
+        "pickedDate": "2026-12-13"
+    },
+    {
+        "title": "You Will Shine",
+        "artist": "Kutiman",
+        "year": 2026,
+        "genre": "Electronic",
+        "styles": [
+            "UK Garage",
+            "House",
+            "Drum n Bass"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273a7f97c78aef909822e7c0fb3",
+        "spotifyLink": "https://open.spotify.com/album/3xA4st7WhQHI9r4j4b55AD",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/you-will-shine/6807394505"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/040",
+        "newsletterIssue": "040",
+        "pickedDate": "2026-12-13"
+    },
+    {
+        "title": "No One Alive Will Listen",
+        "artist": "MorMor",
+        "year": 2026,
+        "genre": "Funk / Soul, Electronic",
+        "styles": [
+            "Neo Soul",
+            "Contemporary R&B"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27399c2dc2967ec2efffd3c0337",
+        "spotifyLink": "https://open.spotify.com/album/3hOjvcK309s7PK0hfdPabx",
+        "links": {
+            "bandcamp": "https://mormor.bandcamp.com/album/no-one-alive-will-listen"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/040",
+        "newsletterIssue": "040",
+        "pickedDate": "2026-12-13"
+    },
+    {
+        "title": "PLASTERBOY",
+        "artist": "ATRIP",
+        "year": 2026,
+        "genre": "Electronic",
+        "styles": [
+            "UK Garage",
+            "House",
+            "Breakbeat"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273ad5d4eba164be14def1cf650",
+        "spotifyLink": "https://open.spotify.com/album/0cA8651b8WpTtatqBRXfQk",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/plasterboy/6814856574"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/040",
+        "newsletterIssue": "040",
+        "pickedDate": "2026-12-13"
     }
 ]
