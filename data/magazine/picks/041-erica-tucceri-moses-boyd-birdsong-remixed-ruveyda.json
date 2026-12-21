@@ -1,0 +1,49 @@
+{
+  "issue": "041",
+  "slug": "041-erica-tucceri-moses-boyd-birdsong-remixed-ruveyda",
+  "date": "2026-12-20",
+  "title": "A tram driver's flute jazz, Moses Boyd's songs of faith, birdsong remixed and Rûveyda's lullabies",
+  "description": "Four new records: Erica Tucceri's debut Route 96, Moses Boyd's Songs For Sinners, A Guide To The Birdsong Remixed on Shika Shika, and Rûveyda's Uykudan Uyan.",
+  "author": "Nir Hasson",
+  "intro": [
+    "The last new albums of the year, just before Christmas: a flute debut born on the trams of Melbourne, the return of Moses Boyd, birdsong turned into electronic music, and a quiet, beautiful album for the late hours."
+  ],
+  "albums": [
+    {
+      "slug": "erica-tucceri-route-96",
+      "spotify": "15O3UW6OwkqBuBmEU60hhk",
+      "label": "DeepMatter Records",
+      "text": [
+        "Route 96 is the debut album from the Australian flautist and composer Erica Tucceri. She started working on it during the pandemic, when she was driving trams in Melbourne. At the end of every shift she hummed her ideas into her phone, and the rides through the city became the inspiration for the tracks.",
+        "A mix of psychedelic jazz and electronics, led by her excellent flute playing."
+      ]
+    },
+    {
+      "slug": "moses-boyd-songs-for-sinners",
+      "spotify": "6lwvh4m0R124kNxrjjVFem",
+      "label": "Exodus Records",
+      "text": [
+        "The London drummer Moses Boyd is back after six years with a new album that is all about faith. It draws on gospel, jazz and church music, all carried by Boyd's own style, with influences from electronic music, rap and London's underground scene.",
+        "Raelle, SHANTÉH and Amber-Simone sing on three of the tracks."
+      ]
+    },
+    {
+      "slug": "various-artists-a-guide-to-the-birdsong-remixed",
+      "bandcamp": "4237527816",
+      "label": "Shika Shika",
+      "text": [
+        "A Guide To The Birdsong Remixed, released on Shika Shika, is the fifth part of a series of music projects built around the calls and songs of endangered birds. On this album, producers and electronic musicians from all over the world remix tracks from the earlier albums in the series and turn the birdsong into electronic music.",
+        "Among the artists are Photay, El Búho, Auntie Flo, Yosi Horikawa and Matias Aguayo with Camille Mandoki."
+      ]
+    },
+    {
+      "slug": "ruveyda-uykudan-uyan",
+      "spotify": "6BziY5AlLwacQt7b0CY6Th",
+      "text": [
+        "The Berlin-based singer Rûveyda has released an album dedicated to her mother. It was born from a childhood memory: her mother singing her to sleep with songs she improvised.",
+        "The music draws on Anatolian musical tradition, Sufi music and the maqam scales, and brings together vocal improvisation, traditional folk and spiritual jazz. A meditative, calming album that fits the night hours especially well."
+      ]
+    }
+  ],
+  "more": []
+}

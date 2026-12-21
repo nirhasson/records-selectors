@@ -3140,5 +3140,81 @@
         "newsletterUrl": "https://nirhasson.substack.com/p/040",
         "newsletterIssue": "040",
         "pickedDate": "2026-12-13"
+    },
+    {
+        "title": "Route 96",
+        "artist": "Erica Tucceri",
+        "year": 2026,
+        "genre": "Jazz, Electronic",
+        "styles": [
+            "Contemporary Jazz",
+            "Fusion"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273c5b7f685c5d309f6dc9ea8b6",
+        "spotifyLink": "https://open.spotify.com/album/15O3UW6OwkqBuBmEU60hhk",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/route-96/6793120117"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/041",
+        "newsletterIssue": "041",
+        "pickedDate": "2026-12-20"
+    },
+    {
+        "title": "Songs For Sinners",
+        "artist": "Moses Boyd",
+        "year": 2026,
+        "genre": "Jazz",
+        "styles": [
+            "Contemporary Jazz",
+            "Gospel"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273ccf84ad106cda6ea1bc2f3cc",
+        "spotifyLink": "https://open.spotify.com/album/6lwvh4m0R124kNxrjjVFem",
+        "links": {},
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/041",
+        "newsletterIssue": "041",
+        "pickedDate": "2026-12-20"
+    },
+    {
+        "title": "A Guide To The Birdsong Remixed",
+        "artist": "Various Artists",
+        "year": 2026,
+        "genre": "Electronic",
+        "styles": [
+            "Downtempo",
+            "Field Recording"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273ee579a266edc7fa15881c9a3",
+        "spotifyLink": "https://open.spotify.com/album/6nyobUOVo6fpR5GkwCPD7j",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/a-guide-to-the-birdsong-remixed/6782478292",
+            "bandcamp": "https://shikashika.bandcamp.com/album/a-guide-to-the-birdsong-remixed"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/041",
+        "newsletterIssue": "041",
+        "pickedDate": "2026-12-20"
+    },
+    {
+        "title": "Uykudan Uyan",
+        "artist": "Rûveyda",
+        "year": 2026,
+        "genre": "Folk, World, & Country, Jazz",
+        "styles": [
+            "Folk",
+            "Sufi",
+            "Spiritual Jazz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273fd0c0f14e38b7669d24dd3f8",
+        "spotifyLink": "https://open.spotify.com/album/6BziY5AlLwacQt7b0CY6Th",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/uykudan-uyan/6814671411"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/041",
+        "newsletterIssue": "041",
+        "pickedDate": "2026-12-20"
     }
 ]
