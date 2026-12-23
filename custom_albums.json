@@ -3216,5 +3216,17 @@
         "newsletterUrl": "https://nirhasson.substack.com/p/041",
         "newsletterIssue": "041",
         "pickedDate": "2026-12-20"
+    },
+    {
+        "title": "Owelu Dreamhouse",
+        "artist": "Owelu Dreamhouse",
+        "year": 2026,
+        "genre": "Jazz, Funk / Soul",
+        "styles": [
+            "Afrobeat"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273e5c33955121f8f689a541d64",
+        "spotifyLink": "https://open.spotify.com/album/0einVbMQUTfMYo4BQnlBil",
+        "links": {}
     }
 ]
