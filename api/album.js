@@ -20,11 +20,19 @@ try {
 // Roll a 0-100 float; CUSTOM_ALBUM_CHANCE_PERCENT is the real odds of picking a custom album
 const CUSTOM_ALBUM_CHANCE_PERCENT = 8
 
+// How each album was matched to Spotify (matchSource, set by processSpotifyMatch in discogs.js).
+// Only these methods reliably play the album itself: checked against Spotify in Dec 2026, 1-8% looked wrong.
+// Left out: "first-album" (always another record by the artist), "album-search" and "track-search"
+// (about a quarter wrong), "search-fallback" and "artist-only" (no player).
+const RELIABLE_MATCHES = new Set(["exact-artist-album", "partial-artist-album", "compilation-title"])
+const playablePool = pool.filter((a) => RELIABLE_MATCHES.has(a.matchSource))
+
 // excludeIds: albums this visitor already saw in this session (sent by the browser)
 function pickFromPool(selectedGenres, excludeIds) {
-  const candidates = pool.filter(
-    (a) => !excludeIds.has(String(a.discogsId)) && (!selectedGenres.length || albumMatchesGenres(a, selectedGenres)),
-  )
+  const inGenre = playablePool.filter((a) => !selectedGenres.length || albumMatchesGenres(a, selectedGenres))
+  const unseen = inGenre.filter((a) => !excludeIds.has(String(a.discogsId)))
+  // Seen everything in a small genre: start over rather than fall back to a slow, less certain live search
+  const candidates = unseen.length ? unseen : inGenre
   if (candidates.length === 0) return null
   return candidates[Math.floor(Math.random() * candidates.length)]
 }

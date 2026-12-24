@@ -1182,3 +1182,43 @@ a#saved-counter { text-decoration: none; }
     list-style-position: inside;
 }
 .home-faq details p { margin: 8px 0 0; font-size: 15px; color: var(--muted); }
+
+/* Small floating Save and Next, shown only while the full buttons are below the screen (float-actions.js).
+   One raised pill with a shadow, so it reads as a layer above the page and not as part of the card. */
+.float-actions {
+    position: fixed;
+    left: 50%;
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    padding: 0 4px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface-solid);
+    box-shadow: 0 10px 28px rgba(20, 20, 30, 0.28), 0 2px 6px rgba(20, 20, 30, 0.16);
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-50%, 12px);
+    transition: opacity 180ms ease, transform 180ms ease, visibility 180ms;
+}
+.float-actions.is-visible { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+.float-actions button {
+    font-family: "Jockey One", serif;
+    font-size: 15px;
+    line-height: 1.2;
+    padding: 11px 16px;
+    border: 0;
+    background: transparent;
+    color: var(--ink-strong);
+    cursor: pointer;
+    white-space: nowrap;
+}
+.float-actions button + button { box-shadow: -1px 0 0 var(--line-strong); } /* thin divider */
+@media (prefers-color-scheme: dark) {
+    .float-actions { background: #3a3a40; border-color: #55555c; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.4); }
+    .float-actions button + button { box-shadow: -1px 0 0 #5d5d66; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .float-actions { transform: translate(-50%, 0); }
+}
