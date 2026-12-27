@@ -3228,5 +3228,452 @@
         "image": "https://i.scdn.co/image/ab67616d0000b273e5c33955121f8f689a541d64",
         "spotifyLink": "https://open.spotify.com/album/0einVbMQUTfMYo4BQnlBil",
         "links": {}
+    },
+    {
+        "title": "Hits Different",
+        "artist": "Omasta",
+        "year": 2026,
+        "genre": "Jazz",
+        "styles": [
+            "Nu Jazz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2736901a5a08ac606240226c4ce",
+        "spotifyLink": "https://open.spotify.com/album/4TcwtDg79cd6RZq2OTsoaF",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/hits-different/6792098915"
+        },
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "Sing the Color Blue",
+        "artist": "Mike Reed's Separatist Party",
+        "year": 2026,
+        "genre": "Rock, Jazz",
+        "styles": [
+            "Art Rock"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2732aed0e5b2fe06dc4cdbecac1",
+        "spotifyLink": "https://open.spotify.com/album/5TqlQib62vhNxdlnLkBD2L",
+        "links": {},
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "THE GOOD SIDE OF THINGS",
+        "artist": "Kelissa",
+        "year": 2026,
+        "genre": "Reggae / Dub",
+        "styles": [
+            "Lovers Rock",
+            "Roots Reggae"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2735b607c413dd7edfa180b0ea8",
+        "spotifyLink": "https://open.spotify.com/album/2L1ARTeGZ31DWtuPS9FJ2j",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/the-good-side-of-things/6780521568"
+        },
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "TRAFO",
+        "artist": "Opek",
+        "year": 2026,
+        "genre": "Jazz",
+        "styles": [
+            "Jazz Beats"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273bca302047d3e690efb61c7b2",
+        "spotifyLink": "https://open.spotify.com/album/17jd3X1ahmiAZmKODkdaWG",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/trafo/1879488235"
+        },
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "Soul In The Horn (Act 2)",
+        "artist": "Soul In The Horn",
+        "year": 2026,
+        "genre": "Electronic, Jazz",
+        "styles": [
+            "Jazz House"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273c6174f91d6dcec3d1a95cc4c",
+        "spotifyLink": "https://open.spotify.com/album/37gC7wLYOJ536al2VIs1WP",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/soul-in-the-horn-act-2/1867889514"
+        },
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "Autumn",
+        "artist": "Nao",
+        "year": 2026,
+        "genre": "Funk / Soul",
+        "styles": [
+            "Alternative R&B"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273d1b24b9de54af03f93af5f3d",
+        "spotifyLink": "https://open.spotify.com/album/7jY9Dj3XultdHEzjtNFvgW",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/autumn/6810303475"
+        },
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "Nefelejcs",
+        "artist": "Àbáse",
+        "year": 2026,
+        "genre": "Electronic, Jazz",
+        "styles": [
+            "Nu Jazz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2739cdac2eceedd89138077c019",
+        "spotifyLink": "https://open.spotify.com/album/6EwvNzE1N39yGFD0wSJBCE",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/nefelejcs/6810599361"
+        },
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "CONTINUUM",
+        "artist": "NOVA FELLOWSHIP",
+        "year": 2026,
+        "genre": "Jazz",
+        "styles": [
+            "Ambient Jazz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273e8199fa3a46455af34df7563",
+        "spotifyLink": "https://open.spotify.com/album/7MhhiCZFYG5Z6YAJyKobG9",
+        "links": {},
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "The Happening",
+        "artist": "SALIMATA",
+        "year": 2025,
+        "genre": "Hip-Hop / Rap",
+        "styles": [
+            "Experimental Hip Hop"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27325eb334d586a7078a1fbffeb",
+        "spotifyLink": "https://open.spotify.com/album/1rWWqI2epKv1GWR2MxpBRK",
+        "links": {},
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "Ananta: Spirit Of Coltrane",
+        "artist": "Miguel Atwood-Ferguson",
+        "year": 2026,
+        "genre": "Jazz",
+        "styles": [
+            "Spiritual Jazz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2735d8d546ecd0987364cb15bfc",
+        "spotifyLink": "https://open.spotify.com/album/4ozvAY7yCvOYYK3WmmWsmp",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/ananta-spirit-of-coltrane/6808674592"
+        },
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "The Last Flower To Bloom",
+        "artist": "Kofi Stone",
+        "year": 2026,
+        "genre": "Hip-Hop / Rap",
+        "styles": [
+            "Jazz Rap"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273075cecca0011de2bc344d942",
+        "spotifyLink": "https://open.spotify.com/album/2vNXPaO874Q179STGjHukd",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/the-last-flower-to-bloom-single/6808945801"
+        },
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "Oxalá Cante com Tempo",
+        "artist": "Pedro Ricardo",
+        "year": 2026,
+        "genre": "World",
+        "styles": [],
+        "image": "https://i.scdn.co/image/ab67616d0000b273a2fd9a5af35aeb03adbb54c1",
+        "spotifyLink": "https://open.spotify.com/album/56FIHx9HmKlPfaosObTGNM",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/oxal%C3%A1-cante-com-tempo/1884074156"
+        },
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "MettaSun",
+        "artist": "Jimetta Rose",
+        "year": 2026,
+        "genre": "Funk / Soul, Jazz",
+        "styles": [
+            "Soul"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2730a72f1e6bccd25548d79316c",
+        "spotifyLink": "https://open.spotify.com/album/6qulHP7EALWBYpkRvQvXaR",
+        "links": {},
+        "show": "Gilles Peterson Show",
+        "host": "Gilles Peterson",
+        "broadcastDate": "2026-12-26"
+    },
+    {
+        "title": "Mal",
+        "artist": "AySay",
+        "year": 2026,
+        "genre": "World, Electronic",
+        "styles": [
+            "Anatolian Folk",
+            "Electronica"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273bb27fdd30cbab6f38c488dac",
+        "spotifyLink": "https://open.spotify.com/album/1d867tm9UuJt9wtJE0n8G8",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/mal/1869245492"
+        }
+    },
+    {
+        "title": "i hope you feel it too",
+        "artist": "Elena Pinderhughes",
+        "year": 2026,
+        "genre": "Jazz, Funk / Soul",
+        "styles": [
+            "Contemporary Jazz",
+            "Neo Soul"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2732ebe674ea260c54dab7b468a",
+        "spotifyLink": "https://open.spotify.com/album/4Onjjp9bmi20nOxkWAyYwS",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/i-hope-you-feel-it-too/6803069404"
+        }
+    },
+    {
+        "title": "Landscapes of Eternity",
+        "artist": "Naïssam Jalal",
+        "year": 2026,
+        "genre": "Jazz, World",
+        "styles": [
+            "Spiritual Jazz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2737dfb30c5932052851d993148",
+        "spotifyLink": "https://open.spotify.com/album/3SLJqehAPSxECpNiPdo0JU",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/landscapes-of-eternity/1876271780"
+        }
+    },
+    {
+        "title": "OUTTANATIONAL",
+        "artist": "Pigeon",
+        "year": 2026,
+        "genre": "Funk / Soul, Electronic",
+        "styles": [
+            "Afro-Disco"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2734e1e9489e5111b0106e3d4d8",
+        "spotifyLink": "https://open.spotify.com/album/7tWb0AVdGiPIYGvJ1iC8Yq",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/outtanational/1861617468"
+        }
+    },
+    {
+        "title": "We Dream",
+        "artist": "Lakecia Benjamin",
+        "year": 2026,
+        "genre": "Jazz, Funk / Soul",
+        "styles": [
+            "Contemporary Jazz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2738a77a83c7c0eadcb39a87b27",
+        "spotifyLink": "https://open.spotify.com/album/6ULTWL9XExl7eMKzoWatE7",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/we-dream/1883698541"
+        }
+    },
+    {
+        "title": "Nakama",
+        "artist": "Rob Araujo",
+        "year": 2026,
+        "genre": "Jazz",
+        "styles": [
+            "Nu Jazz",
+            "Jazz Fusion"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273b2e5faad135839030b827753",
+        "spotifyLink": "https://open.spotify.com/album/53BcEQPyRnqwdqCTlR9hAX",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/nakama/1862304490"
+        },
+        "show": "El Train Radio",
+        "host": "El Train",
+        "broadcastDate": "2026-12-22"
+    },
+    {
+        "title": "Extraordinary",
+        "artist": "Gareth Donkin",
+        "year": 2026,
+        "genre": "Funk / Soul",
+        "styles": [
+            "R&B"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273ab944ae861694a93789632ba",
+        "spotifyLink": "https://open.spotify.com/album/32hK8AqfFkXkXGX7s1UxOE",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/extraordinary/1862296629"
+        },
+        "show": "El Train Radio",
+        "host": "El Train",
+        "broadcastDate": "2026-12-22"
+    },
+    {
+        "title": "MACHIKO",
+        "artist": "Joyce Wrice",
+        "year": 2026,
+        "genre": "Funk / Soul",
+        "styles": [
+            "Alternative R&B"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273040269d60c40c492295c0ee5",
+        "spotifyLink": "https://open.spotify.com/album/4sbsIebNfM8SrLOnQNXOgc",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/machiko/6831790559"
+        },
+        "show": "El Train Radio",
+        "host": "El Train",
+        "broadcastDate": "2026-12-22"
+    },
+    {
+        "title": "Still Sealed, Vol. 1",
+        "artist": "Pac Div",
+        "year": 2026,
+        "genre": "Hip-Hop / Rap",
+        "styles": [],
+        "image": "https://i.scdn.co/image/ab67616d0000b27391740f7b0af747f4dee4b25d",
+        "spotifyLink": "https://open.spotify.com/album/5rP7OhOIXJX3jsivkgvsIs",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/still-sealed-vol-1/6803928158"
+        },
+        "show": "El Train Radio",
+        "host": "El Train",
+        "broadcastDate": "2026-12-22"
+    },
+    {
+        "title": "2 LIVE!",
+        "artist": "K, Le Maestro",
+        "year": 2026,
+        "genre": "Hip-Hop / Rap",
+        "styles": [],
+        "image": "https://i.scdn.co/image/ab67616d0000b2730a6472ac003de20244f94e11",
+        "spotifyLink": "https://open.spotify.com/album/65yv9Tn56RkLAnkjqdQSXl",
+        "links": {},
+        "show": "El Train Radio",
+        "host": "El Train",
+        "broadcastDate": "2026-12-22"
+    },
+    {
+        "title": "Made In Chicago",
+        "artist": "Lalah Hathaway",
+        "year": 2026,
+        "genre": "Funk / Soul",
+        "styles": [
+            "Neo Soul"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27365a345317324ceb05dbf2e6a",
+        "spotifyLink": "https://open.spotify.com/album/3vbq0insUQLxjiFWTcAuce",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/made-in-chicago/6798815429"
+        },
+        "show": "El Train Radio",
+        "host": "El Train",
+        "broadcastDate": "2026-12-22"
+    },
+    {
+        "title": "The Midnight Hour: Lost Tapes JID028",
+        "artist": "Adrian Younge & Ali Shaheed Muhammad",
+        "year": 2026,
+        "genre": "Jazz, Funk / Soul",
+        "styles": [
+            "Jazz-Funk"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273358a0d746d5bf193b2ad6386",
+        "spotifyLink": "https://open.spotify.com/album/3DNuP6vsyP1KPlkeAczCb8",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/the-midnight-hour-lost-tapes-jid028/6805157044"
+        },
+        "show": "El Train Radio",
+        "host": "El Train",
+        "broadcastDate": "2026-12-22"
+    },
+    {
+        "title": "Snakes & Ladders",
+        "artist": "Armand Hammer",
+        "year": 2026,
+        "genre": "Hip-Hop / Rap",
+        "styles": [
+            "Experimental Hip Hop"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2734122837dbfe4c6fbf5dd2c22",
+        "spotifyLink": "https://open.spotify.com/album/7mM5Tj5zFnL8ZSHbADTyjJ",
+        "links": {}
+    },
+    {
+        "title": "Off The Fence",
+        "artist": "The James Hunter Six",
+        "year": 2026,
+        "genre": "Funk / Soul",
+        "styles": [
+            "Soul",
+            "Rhythm & Blues"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273b127508e1ad51034ff711b5e",
+        "spotifyLink": "https://open.spotify.com/album/3pnF8uSu69bKR2CJ5irJNG",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/off-the-fence/1827356554"
+        }
+    },
+    {
+        "title": "Omni",
+        "artist": "James Brandon Lewis Quartet",
+        "year": 2026,
+        "genre": "Jazz",
+        "styles": [
+            "Free Jazz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27344e665f3c85d440dd6a7a1cc",
+        "spotifyLink": "https://open.spotify.com/album/1VWd4ry1AA64DIZYbiBun3",
+        "links": {}
+    },
+    {
+        "title": "PLANET FROG",
+        "artist": "Action Bronson",
+        "year": 2026,
+        "genre": "Hip-Hop / Rap",
+        "styles": [],
+        "image": "https://i.scdn.co/image/ab67616d0000b27339565aaf5cee7e098bc25666",
+        "spotifyLink": "https://open.spotify.com/album/5zRHU8HegfzTYosVvihqet",
+        "links": {}
     }
 ]
