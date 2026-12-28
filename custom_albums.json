@@ -3675,5 +3675,82 @@
         "image": "https://i.scdn.co/image/ab67616d0000b27339565aaf5cee7e098bc25666",
         "spotifyLink": "https://open.spotify.com/album/5zRHU8HegfzTYosVvihqet",
         "links": {}
+    },
+    {
+        "title": "UNTITLED (Courage)",
+        "artist": "SAULT",
+        "year": 2026,
+        "genre": "Funk / Soul, Jazz",
+        "styles": [
+            "Soul",
+            "Funk"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273b9155e45066848a613bd631f",
+        "spotifyLink": "https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/untitled-courage/6849282205"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/042",
+        "newsletterIssue": "042",
+        "pickedDate": "2026-12-27"
+    },
+    {
+        "title": "Sound City Joburg: South Africa's Township Soul 1969-1981",
+        "artist": "Various Artists",
+        "year": 2026,
+        "genre": "Funk / Soul, World",
+        "styles": [
+            "Soul",
+            "Afro-Funk"
+        ],
+        "image": "",
+        "spotifyLink": "https://open.spotify.com/album/4wieBEFe8gfk1l27ao0zVQ",
+        "links": {
+            "bandcamp": "https://analogafrica.bandcamp.com/album/sound-city-joburg-south-africas-township-soul-1969-1981-analog-africa-nr-47"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/042",
+        "newsletterIssue": "042",
+        "pickedDate": "2026-12-27"
+    },
+    {
+        "title": "Outsider",
+        "artist": "Tiwayo",
+        "year": 2026,
+        "genre": "Funk / Soul, Blues",
+        "styles": [
+            "Soul",
+            "Rhythm & Blues"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2733f56ac1bbb70776cd54ee329",
+        "spotifyLink": "https://open.spotify.com/album/0tqbOIywEpsW8uaazK50go",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/outsider/1845147951"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/042",
+        "newsletterIssue": "042",
+        "pickedDate": "2026-12-27"
+    },
+    {
+        "title": "DOTS & NOTES (Murmurations)",
+        "artist": "Fulgeance",
+        "year": 2026,
+        "genre": "Electronic",
+        "styles": [
+            "Ambient",
+            "Instrumental Hip Hop"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2733161cc8e1c274b8769d4383c",
+        "spotifyLink": "https://open.spotify.com/album/5rCYDMChveJnM2NdCb7LQo",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/dots-notes-murmurations/6836458642",
+            "bandcamp": "https://fulgeance.bandcamp.com/album/dots-notes-murmurations"
+        },
+        "editorsPick": true,
+        "newsletterUrl": "https://nirhasson.substack.com/p/042",
+        "newsletterIssue": "042",
+        "pickedDate": "2026-12-27"
     }
 ]

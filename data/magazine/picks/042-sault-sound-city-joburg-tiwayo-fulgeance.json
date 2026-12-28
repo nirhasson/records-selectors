@@ -1,0 +1,49 @@
+{
+  "issue": "042",
+  "slug": "042-sault-sound-city-joburg-tiwayo-fulgeance",
+  "date": "2026-12-27",
+  "title": "SAULT's surprise before Christmas, township soul from Johannesburg, Tiwayo's comeback and Fulgeance's dots and notes",
+  "description": "Four records to close the year: SAULT's UNTITLED (Courage), Analog Africa's Sound City Joburg compilation, Tiwayo's Outsider and Fulgeance's DOTS & NOTES (Murmurations).",
+  "author": "Nir Hasson",
+  "intro": [
+    "The last issue of 2026. The year went by much too fast, but there was a lot worth remembering, and a lot of good music came out. Here's to a calmer, quieter and more exciting year ahead. A few good albums for the last week of the year."
+  ],
+  "albums": [
+    {
+      "slug": "sault-untitled-courage",
+      "spotify": "4Mu94fRjdSBRAMvNTTsXRW",
+      "label": "Forever Living Originals",
+      "text": [
+        "A new album from SAULT, the London supergroup led by the producer Inflo and the singer Cleo Sol. They put it out by surprise just before Christmas, their 14th album and their second this year.",
+        "Ten songs that move between soul, funk, jazz and hip-hop, with Cleo Sol's voice at the center. On the closing song, \"Courage\", they are joined by Jimmy Jam on Rhodes, the bassist Pino Palladino and two members of Jungle on guitar and piano."
+      ]
+    },
+    {
+      "slug": "various-artists-sound-city-joburg-south-africas-township-soul-1969-1981",
+      "bandcamp": "4121864642",
+      "label": "Analog Africa",
+      "text": [
+        "A new compilation from Analog Africa that brings together 22 soul tracks from the townships of Johannesburg, recorded between 1969 and 1981. The townships were settlements built on the edges of the big cities, mostly for Black South Africans, during apartheid.",
+        "American soul, funk and jazz meeting local traditions."
+      ]
+    },
+    {
+      "slug": "tiwayo-outsider",
+      "spotify": "0tqbOIywEpsW8uaazK50go",
+      "label": "Record Kicks",
+      "text": [
+        "A beautiful soul album that came out in April. I only found it recently, through a few year-end lists in soul music. Tiwayo is a French soul singer who started out as a street musician, released two albums on Blue Note and then disappeared. The one who found his demos and brought him back to the studio is Adrian Quesada of Black Pumas, who produced the new album.",
+        "Soul with a warm sound and the influence of blues and old-school R&B."
+      ]
+    },
+    {
+      "slug": "fulgeance-dots-and-notes-murmurations",
+      "bandcamp": "3332097697",
+      "text": [
+        "The French producer Fulgeance made a whole electronic album that, in his own description, starts from a single dot, or a single note. From there the dots connect into one large, complete movement.",
+        "Most of it was made on analog synthesizers, with deep influences from hip-hop, ambient and funk."
+      ]
+    }
+  ],
+  "more": []
+}
