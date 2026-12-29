@@ -3752,5 +3752,62 @@
         "newsletterUrl": "https://nirhasson.substack.com/p/042",
         "newsletterIssue": "042",
         "pickedDate": "2026-12-27"
+    },
+    {
+        "title": "Renascent",
+        "artist": "The Durutti Column",
+        "year": 2026,
+        "genre": "Rock, Electronic",
+        "styles": [
+            "Ambient",
+            "Post-Punk"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27306863efd26b96b3d1b7e43eb",
+        "spotifyLink": "https://open.spotify.com/album/5YocvK2G7GuMDS1YHX51YV",
+        "links": {}
+    },
+    {
+        "title": "Motion",
+        "artist": "The Cinematic Orchestra",
+        "year": 1999,
+        "genre": "Jazz, Electronic",
+        "styles": [
+            "Nu Jazz",
+            "Downtempo"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273cb5c8c17a888e9f15d0cbbc1",
+        "spotifyLink": "https://open.spotify.com/album/7juArEEjY6Eu9uPI6SvCER",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/motion/1417880006"
+        }
+    },
+    {
+        "title": "Forfolks",
+        "artist": "Jeff Parker",
+        "year": 2021,
+        "genre": "Jazz",
+        "styles": [
+            "Ambient Jazz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273c6aadf6bbc8395cf368e8afc",
+        "spotifyLink": "https://open.spotify.com/album/1OhNpb59I9TYU5oERTzMt6",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/forfolks/1592614760"
+        }
+    },
+    {
+        "title": "Music for Nine Post Cards",
+        "artist": "Hiroshi Yoshimura",
+        "year": 1982,
+        "genre": "Electronic",
+        "styles": [
+            "Ambient",
+            "Kankyō Ongaku"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27362162001daa3e45ab2fd47be",
+        "spotifyLink": "https://open.spotify.com/album/0rsMWl21hQOGOwBr6yMtrA",
+        "links": {
+            "appleMusic": "https://music.apple.com/us/album/music-for-nine-post-cards/1790530039"
+        }
     }
 ]

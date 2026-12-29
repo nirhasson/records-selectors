@@ -1,0 +1,62 @@
+{
+  "slug": "5-albums-to-read-with",
+  "title": "5 albums to read with: calm, wordless music for your favorite book",
+  "description": "Five albums that are perfect in the background while you read: almost no words, calm melodies that keep you focused. From Hiroshi Yoshimura and Boards of Canada to Jeff Parker, The Cinematic Orchestra and The Durutti Column.",
+  "date": "2026-12-29",
+  "author": "Nir Hasson",
+  "intro": [
+    "These albums are amazing to put in the background. Pick your favorite book and start to read. There are almost no words in them, just calm melodies that keep you in focus and never pull you away from the page.",
+    "Guitar, piano, synthesizers and a little jazz: five records that fill the room without asking for your attention, and still reward you every time you look up from the book."
+  ],
+  "listHeading": "The 5 albums",
+  "albums": [
+    {
+      "slug": "the-durutti-column-renascent",
+      "spotify": "5YocvK2G7GuMDS1YHX51YV",
+      "text": [
+        "Vini Reilly's guitar has been one of the most beautiful sounds to come out of Manchester since 1980. Renascent, released in July, is the first Durutti Column album in 16 years, made with his longtime drummer Bruce Mitchell and the producer Keir Stewart, partly recorded in Reilly's own kitchen.",
+        "Delicate, echoing guitar lines that float around you. Caoilfhionn Rose sings on two tracks; the rest is guitar."
+      ]
+    },
+    {
+      "slug": "boards-of-canada-inferno",
+      "spotify": "0mu3EvWYfNwBfISSg0q03p",
+      "text": [
+        "Thirteen years after their last album, Boards of Canada came back with a more live-sounding record, with guitars, live drums and synthesizers. Eighteen tracks with titles as cosmic as ever, from \"Prophecy At 1420 MHz\" to \"Deep Time\".",
+        "Warm, slightly blurry and hypnotic. Easy to get lost in, together with your book."
+      ]
+    },
+    {
+      "slug": "the-cinematic-orchestra-motion",
+      "spotify": "7juArEEjY6Eu9uPI6SvCER",
+      "text": [
+        "The 1999 debut from Jason Swinscoe's project on Ninja Tune. Swinscoe built it from tape loops and samples that he sent to musicians, who played their own ideas over them, so it's jazz and electronic music at the same time, like a soundtrack to a film that doesn't exist.",
+        "Six long tracks, perfect for long chapters."
+      ]
+    },
+    {
+      "slug": "jeff-parker-forfolks",
+      "spotify": "1OhNpb59I9TYU5oERTzMt6",
+      "text": [
+        "The second solo guitar album from Jeff Parker, the guitarist of Tortoise, released in December 2021 on International Anthem. Just a guitar and a few loops: six original pieces, plus Thelonious Monk's \"Ugly Beauty\" and the standard \"My Ideal\".",
+        "Quiet, patient and meditative. The Guardian called it \"a meditative gem\", and it's hard to think of a better companion for reading."
+      ]
+    },
+    {
+      "slug": "hiroshi-yoshimura-music-for-nine-post-cards",
+      "spotify": "0rsMWl21hQOGOwBr6yMtrA",
+      "text": [
+        "One of the pioneers of Japanese ambient music. Hiroshi Yoshimura recorded his 1982 debut at home on a Fender Rhodes and a synthesizer, as a demo of music to be played in the Hara Museum of Contemporary Art in Tokyo. The title refers to nine spots in the museum where he imagined the pieces being played.",
+        "Short, gentle melodies with a lot of space between the notes, and room for the words on the page. In 2017 the label Empire of Signs reissued it, and it was back in record stores."
+      ]
+    }
+  ],
+  "closing": [
+    {
+      "heading": "Turn the page",
+      "text": [
+        "Looking for more music like this? Press the button on [WaxRiffle](/) and filter by jazz or electronic, or read our guide on [how to discover new music](/magazine/how-to-discover-new-music). And if you want something for after the book, try [Burial](/magazine/burial-music-for-the-walk-home), music for the walk home."
+      ]
+    }
+  ]
+}
